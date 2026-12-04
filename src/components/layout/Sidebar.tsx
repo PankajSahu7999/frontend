@@ -20,6 +20,7 @@ import {
     Flame,
     Tv,
     Scale,
+    Calculator,
     Globe
 } from 'lucide-react';
 
@@ -151,6 +152,7 @@ const menuItems = [
      { name: 'Compare Casinos', href: '/compare-casinos', icon: Scale },
      { name: 'Casinos by Country', href: '/casinos-by-country', icon: Globe },
      { name: 'Casino Bonuses', href: '/casino-bonuses', icon: Gift },
+     { name: 'Wagering Calculator', href: '/tools/wagering-calculator', icon: Calculator },
     { name: 'Casino News', href: '/news', icon: Megaphone },
     {
         name: 'Guides & Strategy',
