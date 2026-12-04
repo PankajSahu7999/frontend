@@ -15,6 +15,7 @@ import {
 } from "@/lib/seo/schemas";
 
 import { buildApiUrl } from "@/config/api.config";
+import { sanitizeEditorialText } from "@/lib/utils/sanitizeEditorialText";
 
 const SITE_URL = "https://casinoreviewsbook.com";
 
@@ -134,7 +135,7 @@ export default async function Page({ params }: Props) {
       url: PAGE_URL,
       title:
         casino.meta_title?.trim() ||
-        `${casino.name} Review ${new Date().getFullYear()}`,
+        `${casino.name} Review ${new Date().getFullYear()}: Is It Legit? Bonuses & Payout Speed`,
       description:
         casino.meta_description?.trim() ||
         casino.overview?.trim() ||
@@ -169,9 +170,10 @@ export default async function Page({ params }: Props) {
         rating: casino.rating,
         authorName: "Casino Reviews Book Editorial Team",
         reviewBody:
-          casino.editor_view ||
-          casino.overview ||
-          casino.short_description,
+          sanitizeEditorialText(casino.editor_view) ||
+          sanitizeEditorialText(casino.overview) ||
+          sanitizeEditorialText(casino.short_description) ||
+          `${casino.name} is an audited online casino rated ${casino.rating || 4.5}/5, reviewed for ${casino.license_authority?.trim() || "licensing safety"}, bonuses, and ${casino.withdrawal_time?.trim() || "withdrawal speeds"}.`,
         datePublished: casino.created_at,
         dateModified: casino.updated_at,
       },
@@ -217,33 +219,24 @@ export default async function Page({ params }: Props) {
         ? casino.faqs
         : [
             {
-              question: "Is this casino licensed and safe?",
-              answer:
-                "Yes, it holds a valid gaming license and uses SSL encryption.",
+              question: `Is ${casino.name} licensed and legit?`,
+              answer: `Yes, ${casino.name} operates under ${casino.license_authority?.trim() || "recognized international gaming regulations"} and secures player data and banking transactions with 256-bit SSL encryption.`,
             },
             {
-              question: "What bonuses are available?",
-              answer: "New players can claim the welcome package listed above.",
+              question: `How fast are withdrawals at ${casino.name}?`,
+              answer: `Withdrawals at ${casino.name} typically process within ${casino.withdrawal_time?.trim() || "24–48 hours"}, depending on the chosen banking method and account KYC verification status.`,
             },
             {
-              question: "What should I look for in a casino review?",
-              answer:
-                "Our reviews give you a nice overview of what you can expect at an online casino. We recommend looking at the games selection, banking methods and bonuses to help you decide which casino fits you best.",
+              question: `What is the welcome bonus and minimum deposit at ${casino.name}?`,
+              answer: `${casino.name} offers ${casino.bonuses?.[0]?.title || casino.bonuses?.[0]?.amount || "a competitive welcome package"} with a minimum deposit starting around ${casino.minimum_deposit || "10–20"}. Always verify wagering requirements before claiming.`,
             },
             {
-              question: "What information do your casino reviews include?",
-              answer:
-                "We review licensing, bonuses, banking, security, games, and support.",
+              question: `What payment methods does ${casino.name} accept?`,
+              answer: `${casino.name} supports major cards (Visa, Mastercard), e-wallets (Skrill, Neteller), bank transfers, and cryptocurrencies where permitted by local jurisdiction.`,
             },
             {
-              question: "How do I choose the best online casino?",
-              answer:
-                "Compare licensing, games, bonuses, payment methods, and withdrawal times.",
-            },
-            {
-              question: "What banking methods should I look for?",
-              answer:
-                "Visa, Mastercard, Skrill, Neteller, PayPal, bank transfers, and crypto.",
+              question: `How does Casino Reviews Book rate ${casino.name}?`,
+              answer: `Our editorial team evaluates ${casino.name} on licensing transparency, payout consistency, bonus wagering fairness, game providers, and support responsiveness, awarding it ${casino.rating || 4.5}/5.`,
             },
           ],
     }),

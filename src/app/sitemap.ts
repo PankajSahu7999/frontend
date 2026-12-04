@@ -155,6 +155,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/guides",
     "/guides/how-to-win",
     "/guides/crypto-gambling-101",
+    "/tools/wagering-calculator",
     "/about-us",
     "/contact-us",
     "/responsible-gambling",

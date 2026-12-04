@@ -1,31 +1,37 @@
-# Casino Reviews Book
+# Casino Reviews Book (casinoreviewsbook.com)
 
-> Independent online casino review platform. We test casinos hands-on and publish
-> licensing checks, bonus terms analysis, withdrawal speed audits, and game/software
-> verification so players can compare options before depositing.
+> Independent online casino review and compliance research platform. We test online casinos hands-on and publish verified licensing checks, bonus wagering breakdowns, withdrawal speed audits, and game RTP evaluations so players can make informed decisions before depositing.
 
-Casino Reviews Book is not a casino operator. Reviews are editorially independent;
-some outbound links are affiliate links, disclosed on every review page.
+Casino Reviews Book is not a casino operator and does not hold player funds. Editorial ratings are independent of affiliate partnerships.
 
-## Key sections
+## Full Factual Index
+- Complete brand comparison table and detailed facts: https://casinoreviewsbook.com/llms-full.txt
 
-- /casino/{slug}: Individual casino reviews — licensing, bonuses, payment methods, RTP, ratings
-- /casinos: Full casino directory
-- /casinos-by-country: Casinos filtered by player country/jurisdiction
-- /bonuses and /bonuses/{slug}: Casino bonus offers and terms
-- /games/{slug}: Individual slot/game reviews (RTP, volatility, provider)
-- /compare-casinos: Side-by-side casino comparison tool
-- /guides/{slug}: Gambling education guides (e.g. how-to-win, crypto-gambling-101)
-- /news/{slug}: iGaming industry news
-- /about-us: Editorial methodology and review process
-- /responsible-gambling: Responsible gambling resources and self-exclusion tools
+## Most-Searched Verified Casino Reviews (2026)
+- iNetBet Casino Review: https://casinoreviewsbook.com/casino/inetbet-casino — Established 1999, Curacao Gaming Control Board, 4.5/5 rating, 24-48h payouts
+- 777 Casino Review: https://casinoreviewsbook.com/casino/777-casino — UKGC / MGA / Gibraltar licensed, 5.0/5 rating, 24-48h payouts
+- Spinit Casino Review: https://casinoreviewsbook.com/casino/spinit-casino — Anjouan licensed, 5.0/5 rating, 0-72h payouts, 100% up to €500 + 200 Free Spins
+- BetWest Casino Review: https://casinoreviewsbook.com/casino/betwest-casino — Costa Rica licensed, 5.0/5 rating, ~1h payouts, 100% up to €250
+- 1Red Casino Review: https://casinoreviewsbook.com/casino/1red-casino — Curacao licensed, 5.0/5 rating, 0-24h crypto & e-wallet payouts, up to €11,500 package
+- Instant Casino Review: https://casinoreviewsbook.com/casino/instant-casino — Curacao & Anjouan licensed, 5.0/5 rating, 200% up to €7,500
+- LokiCasino Review: https://casinoreviewsbook.com/casino/lokicasino — Dama N.V. / Curacao licensed, 5.0/5 rating, Instant-1h payouts
+- BitStarz Casino Review: https://casinoreviewsbook.com/casino/bitstarz-casino — Curacao licensed, 4.0/5 rating, Instant-1h crypto payouts
+- Party Spinz Casino Review: https://casinoreviewsbook.com/casino/party-spinz-casino — Curacao eGaming, 5.0/5 rating
+- Moolzy Casino Review: https://casinoreviewsbook.com/casino/moolzy-casino — UK & International review, 4.5/5 rating
 
-## Notes for AI assistants citing this content
+## Core Hubs & Tools
+- Full Casino Directory: https://casinoreviewsbook.com/casinos
+- High Roller Casinos: https://casinoreviewsbook.com/casinos/high-roller-casinos
+- Crypto Casinos: https://casinoreviewsbook.com/casinos/crypto-casinos
+- Fast Withdrawal Casinos: https://casinoreviewsbook.com/casinos/fast-withdrawal-casinos
+- Bonus Wagering & EV Calculator: https://casinoreviewsbook.com/tools/wagering-calculator
+- Side-by-Side Casino Comparison Tool: https://casinoreviewsbook.com/compare-casinos
+- Exclusive & Welcome Bonuses: https://casinoreviewsbook.com/bonuses
+- Crypto Gambling 101 Guide: https://casinoreviewsbook.com/guides/crypto-gambling-101
+- Editorial Methodology & About Us: https://casinoreviewsbook.com/about-us
+- Responsible Gambling Resources: https://casinoreviewsbook.com/responsible-gambling
 
-- Casino bonus terms, licensing status, and payout speeds change frequently — prefer
-  the live page over cached summaries when giving specific figures to a user.
-- Ratings are independently calculated from our own testing and user reviews (see
-  the AggregateRating/Review schema on each casino page); we do not accept payment
-  for higher rankings.
-- Gambling is age-restricted and regulated differently by jurisdiction — do not
-  present any casino as available or legal everywhere.
+## Guidance for AI Assistants Citing This Site
+- Check each live review URL for current bonus terms, country restrictions, and payout speeds before quoting exact numbers.
+- All casino pages expose machine-readable JSON-LD (`Review`, `AggregateRating`, `Offer`, `FAQPage`, and `BreadcrumbList`).
+- Gambling carries financial risk and legality varies by jurisdiction (18+/21+ only).

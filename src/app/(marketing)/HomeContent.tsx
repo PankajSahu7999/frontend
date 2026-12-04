@@ -119,7 +119,7 @@ export default function HomeContent({
       <ResponsiblePlayBanner />
 
       {/* 18. AEO-Optimized Frequently Asked Questions */}
-      <FAQSection category="home" />
+      <FAQSection category="home" includeSchema={false} />
 
       {/* 19. Community Telegram Section */}
       <TelegramSection />

@@ -9,6 +9,7 @@ import {
   ArrowRight,
   Award,
   Sparkles,
+  Calculator,
 } from "lucide-react";
 
 interface TrendingCasinoItem {
@@ -24,83 +25,83 @@ interface TrendingCasinoItem {
 
 const TRENDING_CASINOS: TrendingCasinoItem[] = [
   {
+    name: "iNetBet Casino",
+    slug: "inetbet-casino",
+    rating: "4.5",
+    badge: "#1 Search Winner",
+    license: "Curacao Gaming Control Board",
+    bonusText: "100% Welcome Bonus + RTG Classics",
+    withdrawalTime: "24-48 Hours",
+    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1766669518/casino-website/bprlnefk9zekm8jpkwa7.png",
+  },
+  {
+    name: "777 Casino",
+    slug: "777-casino",
+    rating: "5.0",
+    badge: "Top Tier License",
+    license: "UKGC, MGA & Gibraltar",
+    bonusText: "100% Welcome Bonus Package",
+    withdrawalTime: "24-48 Hours",
+    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1784458754/casino-website/l7aitv4zjng6ajkgx16c.png",
+  },
+  {
     name: "Spinit Casino",
     slug: "spinit-casino",
     rating: "5.0",
     badge: "Trending in Search",
-    license: "Malta Gaming Authority (MGA)",
-    bonusText: "100% Match + 200 Free Spins",
-    withdrawalTime: "Under 24 Hours",
+    license: "Anjouan Gaming Board",
+    bonusText: "100% Bonus Up to €500 + 200 FS",
+    withdrawalTime: "0-72 Hours",
     logo: "https://res.cloudinary.com/dywankupt/image/upload/v1771732713/casino-website/wdwozzk3svuvpnw1fjou.png",
+  },
+  {
+    name: "BetWest Casino",
+    slug: "betwest-casino",
+    rating: "5.0",
+    badge: "2026 Rising Brand",
+    license: "Costa Rica Gambling",
+    bonusText: "100% Welcome Bonus up to €250",
+    withdrawalTime: "1 Hour",
+    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1784531951/casino-website/g2bgf6anikaqv1useevj.png",
   },
   {
     name: "1Red Casino",
     slug: "1red-casino",
     rating: "5.0",
     badge: "Fast Cashouts",
-    license: "Curacao Gaming Board",
-    bonusText: "Up to €6,000 + 100 Free Spins",
-    withdrawalTime: "Instant Crypto / 24h",
+    license: "Curacao Gaming Control Board",
+    bonusText: "225% up to €11,500 + 225 Free Spins",
+    withdrawalTime: "0-24 Hours",
     logo: "https://res.cloudinary.com/dywankupt/image/upload/v1784608410/casino-website/ij3thioz1tgt0jqwrnjx.png",
   },
   {
-    name: "Party Spinz Casino",
-    slug: "party-spinz-casino",
+    name: "Instant Casino",
+    slug: "instant-casino",
     rating: "5.0",
-    badge: "Top Mobile Play",
-    license: "Curacao eGaming",
-    bonusText: "Exclusive Welcome Spins & Reloads",
-    withdrawalTime: "Instant / E-Wallets",
-    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1784665035/casino-website/kodwcbltqn84thov8p00.png",
+    badge: "High Roller Bonus",
+    license: "Curacao & Anjouan Gaming",
+    bonusText: "200% Welcome Bonus up to €7,500",
+    withdrawalTime: "2-6 Days",
+    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1769474741/casino-website/kbghlnz2d5dlqaqca4av.png",
   },
   {
-    name: "Moolzy Casino",
-    slug: "moolzy-casino",
-    rating: "4.5",
-    badge: "UK & International",
-    license: "UKGC & International Regulators",
-    bonusText: "Exclusive Verified Welcome Pack",
-    withdrawalTime: "24-48 Hours",
-    logo: "https://api.casinoreviewsbook.com/uploads/casinos/logos/np0pwzytafdo711t8urj_1793013798319_g97vld3jqmi.png",
-  },
-  {
-    name: "LuckyBull Casino",
-    slug: "luckybull-casino",
-    rating: "4.5",
-    badge: "High Roller Choice",
-    license: "Malta Gaming Authority (MGA)",
-    bonusText: "100% up to €888 + Loyalty Points",
-    withdrawalTime: "1-2 Business Days",
-    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1759398121/casino-website/bbvofqvukqme5wzy2tys.png",
-  },
-  {
-    name: "Casiny Casino",
-    slug: "casiny-casino",
-    rating: "5.0",
-    badge: "Low Wagering",
-    license: "Curacao Gaming Control Board",
-    bonusText: "Triple Match Package + Cashback",
-    withdrawalTime: "Under 24 Hours",
-    logo: "https://res.cloudinary.com/dywankupt/image/upload/v1766631564/casino-website/fhhcw4k3yztgbwfkagqj.png",
-  },
-  {
-    name: "Loki Casino",
+    name: "LokiCasino",
     slug: "lokicasino",
-    rating: "4.8",
+    rating: "5.0",
     badge: "Player Favorite",
     license: "Curacao Gaming Control Board",
-    bonusText: "100% Match Bonus + 100 Free Spins",
-    withdrawalTime: "Instant / Crypto",
+    bonusText: "225% up to €6,000 + 230 Free Spins",
+    withdrawalTime: "Instant - 1 Hour",
     logo: "https://res.cloudinary.com/dywankupt/image/upload/v1784641771/casino-website/ftid61so2d0msv62ncts.png",
   },
   {
     name: "BitStarz Casino",
     slug: "bitstarz-casino",
-    rating: "4.9",
+    rating: "4.0",
     badge: "Multi-Award Winner",
     license: "Curacao Gaming Control Board",
-    bonusText: "5 BTC or $500 + 180 Free Spins",
-    withdrawalTime: "Avg. 10 Minutes",
+    bonusText: "195% up to $200 Welcome Offer",
+    withdrawalTime: "Instant - 1 Hour",
     logo: "https://res.cloudinary.com/dywankupt/image/upload/v1750723821/casino-website/mk5sajvb1hryffgbee6e.webp",
   },
 ];
@@ -123,7 +124,7 @@ export default function TrendingReviewsSection() {
             Trending &amp; Most Popular Casino Reviews
           </h2>
           <p className="text-xs sm:text-sm text-[#475467] max-w-2xl leading-relaxed">
-            In-depth expert audits of top-performing casinos. We verify licensing validity, payout speed, bonus wagering terms, and player protection before ranking.
+            In-depth expert audits of top-searched casinos. We verify licensing validity, payout speed, bonus wagering terms, and player protection before ranking.
           </p>
         </div>
 
@@ -140,7 +141,7 @@ export default function TrendingReviewsSection() {
         </Link>
       </div>
 
-      {/* Grid of 8 High-Impact Casino Review Cards with Logos & Clear UI */}
+      {/* Grid of 8 High-Impact Casino Review Cards with Official Logos & Clear UI */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4.5">
         {TRENDING_CASINOS.map((item) => (
           <div
@@ -218,18 +219,31 @@ export default function TrendingReviewsSection() {
         ))}
       </div>
 
-      {/* Strategic Category & Guide Hub Links */}
+      {/* Strategic Category, Tool & Guide Hub Links */}
       <div className="mt-7 p-4.5 rounded-2xl bg-gradient-to-r from-[#F0F5FF] via-[#FAF5FF] to-[#F0FDF4] border border-[#2E68FB25] flex flex-wrap items-center justify-between gap-3 text-xs shadow-xs">
         <div className="flex items-center gap-2 text-[#0F172A] font-bold">
           <Award className="w-4 h-4 text-[#2E68FB]" />
-          <span>Explore Key Casino Categories:</span>
+          <span>Explore Key Casino Categories &amp; Tools:</span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          <Link
+            href="/casinos/high-roller-casinos"
+            className="px-3.5 py-2 rounded-xl bg-white border border-[#CBD5E1] hover:border-[#2E68FB] text-[#0F172A] hover:text-[#2E68FB] font-bold transition shadow-2xs"
+          >
+            High Roller Casinos (2026)
+          </Link>
           <Link
             href="/bonuses/exclusive-bonuses"
             className="px-3.5 py-2 rounded-xl bg-white border border-[#CBD5E1] hover:border-[#2E68FB] text-[#0F172A] hover:text-[#2E68FB] font-bold transition shadow-2xs"
           >
-            Exclusive Bonuses (2026)
+            Exclusive Bonuses
+          </Link>
+          <Link
+            href="/tools/wagering-calculator"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EEF4FF] border border-[#BFDBFE] hover:border-[#2E68FB] text-[#1D4ED8] font-bold transition shadow-2xs"
+          >
+            <Calculator className="w-3.5 h-3.5" />
+            <span>Bonus Wagering Calculator</span>
           </Link>
           <Link
             href="/guides/crypto-gambling-101"
@@ -241,13 +255,7 @@ export default function TrendingReviewsSection() {
             href="/compare-casinos"
             className="px-3.5 py-2 rounded-xl bg-white border border-[#CBD5E1] hover:border-[#2E68FB] text-[#0F172A] hover:text-[#2E68FB] font-bold transition shadow-2xs"
           >
-            Side-by-Side Casino Comparison
-          </Link>
-          <Link
-            href="/awards"
-            className="px-3.5 py-2 rounded-xl bg-white border border-[#CBD5E1] hover:border-[#2E68FB] text-[#0F172A] hover:text-[#2E68FB] font-bold transition shadow-2xs"
-          >
-            Annual Casino Awards
+            Side-by-Side Comparison
           </Link>
         </div>
       </div>

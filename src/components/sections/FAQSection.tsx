@@ -101,7 +101,10 @@ export function FAQSection({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqSchema({ pageUrl, faqs: displayFaqs })),
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              ...faqSchema({ pageUrl, faqs: displayFaqs }),
+            }),
           }}
         />
       )}

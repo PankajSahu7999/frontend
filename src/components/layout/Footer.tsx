@@ -246,6 +246,7 @@ export function Footer() {
               <li><Link href="/bonuses/free-spins-bonuses">Free Spins</Link></li>
               <li><Link href="/bonuses/cashback-bonuses">Cashback Bonuses</Link></li>
               <li><Link href="/bonuses/exclusive-bonuses">Exclusive Bonuses</Link></li>
+              <li><Link href="/tools/wagering-calculator">Wagering Calculator</Link></li>
             </ul>
           </div>
           {/* Column 4 */}

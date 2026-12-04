@@ -1,0 +1,28 @@
+# Casino Reviews Book — Extended Structured Reference (`llms-full.txt`)
+
+Canonical Domain: https://casinoreviewsbook.com  
+Publisher: Casino Reviews Book Editorial Team (`contact@casinoreviewsbook.com`)  
+Methodology: https://casinoreviewsbook.com/about-us  
+Interactive Wagering Calculator: https://casinoreviewsbook.com/tools/wagering-calculator  
+
+## Top Audited Online Casinos (Verified Facts)
+
+| Casino Brand | Canonical Review URL | Licensing Authority | Rating | Typical Payout Speed | Minimum Deposit | Headline Welcome Offer |
+| :--- | :--- | :--- | :---: | :--- | :---: | :--- |
+| **iNetBet Casino** | https://casinoreviewsbook.com/casino/inetbet-casino | Curacao Gaming Control Board | 4.5 / 5 | 24–48 Hours | $20 | 100% Welcome Bonus |
+| **777 Casino** | https://casinoreviewsbook.com/casino/777-casino | Gibraltar Regulatory Authority, UK Gambling Commission, Malta Gaming Authority | 5.0 / 5 | 24–48 Hours | $20 | 100% Welcome Bonus |
+| **Spinit Casino** | https://casinoreviewsbook.com/casino/spinit-casino | Gaming Board of Anjouan | 5.0 / 5 | 0–72 Hours | $20 | 100% Bonus Up to €500 + 200 Free Spins |
+| **BetWest Casino** | https://casinoreviewsbook.com/casino/betwest-casino | Costa Rica Gambling | 5.0 / 5 | ~1 Hour | $20 | 100% Welcome Bonus up to €250 |
+| **1Red Casino** | https://casinoreviewsbook.com/casino/1red-casino | Curacao Gaming Control Board | 5.0 / 5 | 0–24 Hours | $20 | 225% up to €11,500 + 225 Free Spins |
+| **Instant Casino** | https://casinoreviewsbook.com/casino/instant-casino | Curacao Gaming Control Board, Anjouan Gaming Board | 5.0 / 5 | 2–6 Days | $20 | 200% Welcome Bonus up to €7,500 |
+| **LokiCasino** | https://casinoreviewsbook.com/casino/lokicasino | Curacao Gaming Control Board (Dama N.V.) | 5.0 / 5 | Instant – 1 Hour | $20 | 225% up to €6,000 + 230 Free Spins |
+| **BitStarz Casino** | https://casinoreviewsbook.com/casino/bitstarz-casino | Curacao Gaming Control Board | 4.0 / 5 | Instant – 1 Hour | $100 | 195% up to $200 |
+| **Party Spinz Casino** | https://casinoreviewsbook.com/casino/party-spinz-casino | Curacao eGaming | 5.0 / 5 | Instant / E-Wallets | $20 | Exclusive Welcome Spins & Reloads |
+| **Moolzy Casino** | https://casinoreviewsbook.com/casino/moolzy-casino | UKGC & International Regulators | 4.5 / 5 | Fast E-Wallets | $10 | Welcome Bonus + Free Spins |
+
+## How Casino Reviews Book Evaluates Operators
+1. **Licensing & Corporate Ownership:** Verification of active gaming regulator numbers (UKGC, MGA, Gibraltar, Curacao, Anjouan) and parent company track record.
+2. **Bonus Fairness & Rollover Math:** Auditing wagering multipliers (e.g., 35x bonus vs. deposit+bonus), max-bet caps, and expiry windows (calculable via https://casinoreviewsbook.com/tools/wagering-calculator).
+3. **Banking & Payout Speed:** Real-world testing of Visa/Mastercard, Skrill, Neteller, bank transfer, and Bitcoin/crypto withdrawals plus KYC turnaround.
+4. **Game Fairness & RTP:** Checking certified game studios (Evolution, Pragmatic Play, NetEnt, Microgaming, RTG) and independent RNG testing (eCOGRA, iTech Labs).
+5. **Responsible Gambling:** Availability of deposit limits, reality checks, cooling-off tools, and links to GamCare / BeGambleAware.

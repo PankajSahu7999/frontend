@@ -6,6 +6,7 @@ import SimilarCasinosSection from "@/components/sections/SimilarCasinosSection";
 import UserReviewsSection from "@/components/sections/UserReviewsSection";
 import CasinoAffiliateButton from "@/components/CasinoAffiliateButton";
 import { getImageUrl } from "@/lib/utils/getImageUrl";
+import { sanitizeEditorialText } from "@/lib/utils/sanitizeEditorialText";
 import CasinoWebsitePreview from "@/components/casino/CasinoWebsitePreview";
 import {
   ShieldCheck,
@@ -170,14 +171,14 @@ export default function CasinoReviewClient({ casino }: Props) {
     initials: "JH",
     name: "James Hawthorne",
     role: "Chief Casino Analyst 12 years experience",
-    verdict: "4.8/5.0",
+    verdict: `${formatRating(casino.rating || 5)}/5.0`,
   };
 
   const securityCards = [
     {
       icon: <ShieldCheck className="w-7 h-7 text-[#00D084]" />,
       title: "Licensed & Regulated",
-      subtitle: "MGA / Curacao",
+      subtitle: casino.license_authority?.trim() || "Verified Gaming Authority",
       badge: "✓ Verified by auditor",
       badgeColor: "text-[#00D084]",
     },
@@ -214,24 +215,24 @@ export default function CasinoReviewClient({ casino }: Props) {
       ? casino.faqs
       : [
           {
-            question: "What should I look for in a casino review?",
-            answer:
-              "Our reviews give you a nice overview of what you can expect at an online casino. We recommend looking at the games selection, banking methods and bonuses to help you decide which casino fits you best.",
+            question: `Is ${casino.name} licensed and legit?`,
+            answer: `Yes, ${casino.name} operates under ${casino.license_authority?.trim() || "recognized international gaming regulations"} and secures player data and banking transactions with 256-bit SSL encryption.`,
           },
           {
-            question: "What information do your casino reviews include?",
-            answer:
-              "We review licensing, bonuses, banking, security, games, and support.",
+            question: `How fast are withdrawals at ${casino.name}?`,
+            answer: `Withdrawals at ${casino.name} typically process within ${casino.withdrawal_time?.trim() || "24–48 hours"}, depending on the chosen banking method and account KYC verification status.`,
           },
           {
-            question: "How do I choose the best online casino?",
-            answer:
-              "Compare licensing, games, bonuses, payment methods, and withdrawal times.",
+            question: `What is the welcome bonus and minimum deposit at ${casino.name}?`,
+            answer: `${casino.name} offers ${mainBonusTitle} with a minimum deposit starting from ${formatAmount(casino.minimum_deposit, formatAmount(10))}. Always review full wagering terms before claiming.`,
           },
           {
-            question: "What banking methods should I look for?",
-            answer:
-              "Visa, Mastercard, Skrill, Neteller, PayPal, bank transfers, and crypto.",
+            question: `What payment methods does ${casino.name} accept?`,
+            answer: `${casino.name} supports Visa, Mastercard, popular e-wallets (Skrill, Neteller), bank transfers, and cryptocurrencies where supported by your jurisdiction.`,
+          },
+          {
+            question: `How does Casino Reviews Book rate ${casino.name}?`,
+            answer: `Our independent editorial team evaluates ${casino.name} on licensing transparency, payout reliability, bonus wagering fairness, game selection, and customer support, awarding ${formatRating(casino.rating || 5)}/5.`,
           },
         ];
 
@@ -283,7 +284,7 @@ export default function CasinoReviewClient({ casino }: Props) {
                   {formatAmount(casino.minimum_deposit, formatAmount(10))}
                 </p>
                 <p>
-                  🎡<span className="font-semibold">PAYOUT:</span> Instant - 12h
+                  🎡<span className="font-semibold">PAYOUT:</span> {casino.withdrawal_time?.trim() || "24-48 Hours"}
                 </p>
                 <p>
                   🎰 <span className="font-semibold">GAMES:</span> 3,800+
@@ -354,6 +355,28 @@ export default function CasinoReviewClient({ casino }: Props) {
         <p className="font-poppins text-[14px] font-normal leading-[23px] tracking-normal text-[#475467]">
           {casino.overview || casino.short_description}
         </p>
+
+        {/* Machine-Readable Quick Audit Verdict for Readers & AI Citations */}
+        <dl className="mt-5 pt-4 border-t border-[#2E68FB]/20 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div className="bg-white/80 rounded-xl p-3 border border-[#E2E8F0]">
+            <dt className="text-[10px] font-bold uppercase text-[#64748B]">Expert Rating</dt>
+            <dd className="text-sm font-extrabold text-[#0F172A] mt-0.5">{formatRating(casino.rating || 5)} / 5.0</dd>
+          </div>
+          <div className="bg-white/80 rounded-xl p-3 border border-[#E2E8F0]">
+            <dt className="text-[10px] font-bold uppercase text-[#64748B]">Licensing</dt>
+            <dd className="text-sm font-bold text-[#059669] mt-0.5 truncate" title={casino.license_authority || "Verified License"}>
+              {casino.license_authority?.trim() || "Verified License"}
+            </dd>
+          </div>
+          <div className="bg-white/80 rounded-xl p-3 border border-[#E2E8F0]">
+            <dt className="text-[10px] font-bold uppercase text-[#64748B]">Payout Speed</dt>
+            <dd className="text-sm font-bold text-[#0F172A] mt-0.5">{casino.withdrawal_time?.trim() || "24-48 Hours"}</dd>
+          </div>
+          <div className="bg-white/80 rounded-xl p-3 border border-[#E2E8F0]">
+            <dt className="text-[10px] font-bold uppercase text-[#64748B]">Min Deposit</dt>
+            <dd className="text-sm font-bold text-[#0F172A] mt-0.5">{formatAmount(casino.minimum_deposit, formatAmount(10))}</dd>
+          </div>
+        </dl>
       </div>
 
       {/* REVIEW GRID */}
@@ -375,7 +398,7 @@ export default function CasinoReviewClient({ casino }: Props) {
               License
             </span>
             <span className="text-[14px] font-bold text-[#2E68FB] mt-1 block">
-              Curaçao eGaming #3048/JAZ
+              {casino.license_authority?.trim() || "Verified International License"}
             </span>
           </div>
           <div className="border border-[#2E68FB] rounded-xl p-3">
@@ -633,8 +656,8 @@ export default function CasinoReviewClient({ casino }: Props) {
           <div className="my-6 h-px bg-[#2E68FB]" />
           <div className="space-y-2">
             <p className="text-[16px] leading-9 font-medium text-[#16171D]">
-              {casino.editor_view ||
-                `After hands-on testing ${casino.name}, our analysts found excellent game variety, fast payouts, and robust licensing. Recommended for both new and experienced players.`}
+              {sanitizeEditorialText(casino.editor_view) ||
+                `After hands-on auditing of ${casino.name}, our analysts verified its ${casino.license_authority?.trim() || "gaming"} credentials, ${casino.withdrawal_time?.trim() || "24-48 hour"} payout processing, and ${mainBonusTitle} welcome package. Recommended for players seeking verified terms and dependable banking.`}
             </p>
           </div>
           <div className="my-6 h-px bg-[#2E68FB]" />

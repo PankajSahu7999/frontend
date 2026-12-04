@@ -34,10 +34,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     });
   }
   
+  const currentYear = new Date().getFullYear();
+
   return generateSEO({
-    title: `Best ${data?.category?.name} Casinos - Casino Reviews Book`,
-    description: `Discover the best ${data?.category?.name} casinos with expert reviews, featuring top bonuses, free spins,  welcome bonuses, supported games, payment methods, licensing information and fast withdrawals.`,
+    title: `Best ${data?.category?.name} ${currentYear} - Verified Ratings & Reviews`,
+    description: `Discover the best ${data?.category?.name} with expert reviews, featuring top bonuses, free spins, welcome bonuses, supported games, payment methods, licensing information and fast withdrawals.`,
     path: `/casinos/${data.category.slug || slug}`,
+    image: data?.category?.featured_image,
     keywords: [
       data?.category.name,
       "online casino",
@@ -54,12 +57,13 @@ export default async function CategoryCasinoPage({ params }: Props) {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
 
+  const categoryName = data?.category?.name || "Online";
+
   const graph = buildSchemaGraph({
     webpage: webpageSchema({
       url: `https://casinoreviewsbook.com/casinos/${slug}/`,
-      title: `Best ${data?.category?.name} Casinos (${new Date().getFullYear()})`,
-      description:
-        "Discover trusted ${category.name} casinos with expert reviews, bonuses, games, payment methods and licensing information.",
+      title: `Best ${categoryName} (${new Date().getFullYear()})`,
+      description: `Discover trusted ${categoryName} with expert reviews, bonuses, games, payment methods and licensing information.`,
     }),
     collectionPage: collectionPageSchema({
       pageUrl: `https://casinoreviewsbook.com/casinos/${slug}/`,
