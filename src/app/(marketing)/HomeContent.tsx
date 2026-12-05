@@ -1,29 +1,31 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import dynamic from 'next/dynamic';
 import { Hero } from "@/components/sections/Hero";
-import TrustEvidenceStrip from "@/components/sections/TrustEvidenceStrip";
 import CasinoFilter, { AdvancedFilterState } from "@/components/sections/CasinoFilter";
 import NewCasinoSection from "@/components/sections/NewCasino";
 import CategorySection from "@/components/sections/CategorySection";
-import ReviewMethodologySection from "@/components/sections/ReviewMethodologySection";
-import ExploreCasinoSection from "@/components/sections/ExploreCasino";
-import CompareByNeedSection from "@/components/sections/CompareByNeedSection";
-import PopularCasinoSection from "@/components/sections/PopularCasinoSection";
-import CasinoShowsSection from "@/components/sections/CasinoShowsSection";
-import CountryLegalSection from "@/components/sections/CountryLegalSection";
-import SpinRallySection from "@/components/sections/SpinRallySection";
-import { BonuesSection2 } from "@/components/sections/BonusSection2";
-import AllCasinoSection from "@/components/sections/AllCasinoSection";
 import { useAppDispatch, useCasinos } from "@/hooks/useRedux";
 import { filterCasinosByTags, filterCasinosAdvanced, setInitialCasinos } from "@/store/slices/casinoSlice";
 import { setInitialNews } from "@/store/slices/newsSlice";
-import { NewsCarousel } from "@/components/sections/NewsCarousel";
-import TrendingReviewsSection from "@/components/sections/TrendingReviewsSection";
-import { HomeSEOSection } from "@/components/sections/HomeSEOSection";
-import ResponsiblePlayBanner from "@/components/sections/ResponsiblePlayBanner";
-import { FAQSection } from "@/components/sections/FAQSection";
-import { TelegramSection } from "@/components/sections/TelegramSection";
+
+// Defer below-the-fold sections for code-splitting while preserving SSR HTML for SEO
+const TrustEvidenceStrip = dynamic(() => import("@/components/sections/TrustEvidenceStrip"), { ssr: true });
+const ExploreCasinoSection = dynamic(() => import("@/components/sections/ExploreCasino"), { ssr: true });
+const CompareByNeedSection = dynamic(() => import("@/components/sections/CompareByNeedSection"), { ssr: true });
+const PopularCasinoSection = dynamic(() => import("@/components/sections/PopularCasinoSection"), { ssr: true });
+const CasinoShowsSection = dynamic(() => import("@/components/sections/CasinoShowsSection"), { ssr: true });
+const CountryLegalSection = dynamic(() => import("@/components/sections/CountryLegalSection"), { ssr: true });
+const SpinRallySection = dynamic(() => import("@/components/sections/SpinRallySection"), { ssr: true });
+const BonuesSection2 = dynamic(() => import("@/components/sections/BonusSection2").then(m => m.BonuesSection2), { ssr: true });
+const AllCasinoSection = dynamic(() => import("@/components/sections/AllCasinoSection"), { ssr: true });
+const NewsCarousel = dynamic(() => import("@/components/sections/NewsCarousel").then(m => m.NewsCarousel), { ssr: true });
+const TrendingReviewsSection = dynamic(() => import("@/components/sections/TrendingReviewsSection"), { ssr: true });
+const HomeSEOSection = dynamic(() => import("@/components/sections/HomeSEOSection").then(m => m.HomeSEOSection), { ssr: true });
+const ResponsiblePlayBanner = dynamic(() => import("@/components/sections/ResponsiblePlayBanner"), { ssr: true });
+const FAQSection = dynamic(() => import("@/components/sections/FAQSection").then(m => m.FAQSection), { ssr: true });
+const TelegramSection = dynamic(() => import("@/components/sections/TelegramSection").then(m => m.TelegramSection), { ssr: true });
 
 export default function HomeContent({
   initialCasinos = [],
@@ -61,61 +63,58 @@ export default function HomeContent({
 
   return (
     <div className="overflow-x-hidden w-full">
-      {/* 1. Hero with Verification-First proposition & Search */}
+      {/* 1. Hero with Verification-First proposition */}
       <Hero isHomepage={true} />
 
-    
-      {/* 3. Interactive Filter */}
+      {/* 2. Interactive Filter */}
       <CasinoFilter 
         onFilterChange={handleFilterChange} 
         onAdvancedFilterChange={handleAdvancedFilterChange}
       />
 
-      {/* 4. New Casinos Carousel */}
+      {/* 3. New Casinos Carousel */}
       <NewCasinoSection casinos={activeCasinos} />
-  
 
-      {/* 5. Casino Categories Quick Chips */}
+      {/* 4. Casino Categories Quick Chips */}
       <CategorySection />
-{/* 2. Trust & Evidence Strip */}
-      <TrustEvidenceStrip />
-      {/* 6. Review Methodology (E-E-A-T 6-Step Verification Timeline) */}
-      {/* <ReviewMethodologySection /> */}
 
-      {/* 7. Explore Casinos Section */}
+      {/* 5. Trust & Evidence Strip */}
+      <TrustEvidenceStrip />
+
+      {/* 6. Explore Casinos Section */}
       <ExploreCasinoSection casinos={activeCasinos} />
 
-      {/* 8. Compare by What Matters (Intent Cards: Withdrawals, Bonus, Mobile, License) */}
+      {/* 7. Compare by What Matters */}
       <CompareByNeedSection />
 
-      {/* 9. Popular Casinos Carousel */}
+      {/* 8. Popular Casinos Carousel */}
       <PopularCasinoSection casinos={activeCasinos} />
 
-      {/* 10. Live Casino Shows Section */}
+      {/* 9. Live Casino Shows Section */}
       <CasinoShowsSection casinos={activeCasinos} />
 
-      {/* 11. Jurisdiction & Local Rules (UK, India, Russia Context + Disclaimers) */}
+      {/* 10. Jurisdiction & Local Rules */}
       <CountryLegalSection />
 
-      {/* 12. Spin Rally Section */}
+      {/* 11. Spin Rally Section */}
       <SpinRallySection casinos={activeCasinos} />
 
-      {/* 13. Featured Bonuses Section */}
+      {/* 12. Featured Bonuses Section */}
       <BonuesSection2 />
 
-      {/* 14. All Casinos Directory List */}
+      {/* 13. All Casinos Directory List */}
       <AllCasinoSection casinos={activeCasinos} />
       
-      {/* 15. Latest Industry News Carousel */}
+      {/* 14. Latest Industry News Carousel */}
       <NewsCarousel news={initialNews} />
 
-      {/* 15.5 Trending & Most Popular Casino Reviews (SEO Internal Link Hub) */}
+      {/* 15. Trending & Most Popular Casino Reviews (SEO Internal Link Hub) */}
       <TrendingReviewsSection />
 
       {/* 16. Topical Authority Editorial Section */}
       <HomeSEOSection />
 
-      {/* 17. Responsible Gaming Advisory Panel (18+ & Hotlines) */}
+      {/* 17. Responsible Gaming Advisory Panel */}
       <ResponsiblePlayBanner />
 
       {/* 18. AEO-Optimized Frequently Asked Questions */}

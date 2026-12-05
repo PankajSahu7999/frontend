@@ -114,7 +114,9 @@ export default function AllCasinoSection({
 
                     <div className="flex items-center gap-1 order-1 sm:order-2">
                         <button
-                            className="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50 disabled:opacity-40 disabled:hover:bg-transparent transition-colors"
+                            type="button"
+                            aria-label="Previous page"
+                            className="w-9 h-9 flex items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:hover:bg-transparent transition-colors cursor-pointer"
                             onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                             disabled={currentPage === 1}
                         >
@@ -124,7 +126,8 @@ export default function AllCasinoSection({
                         {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
                             <button
                                 key={page}
-                                className={`w-8 h-8 rounded-lg text-sm font-semibold transition-all ${currentPage === page
+                                aria-label={`Page ${page}`}
+                                className={`w-9 h-9 rounded-lg text-sm font-semibold transition-all cursor-pointer ${currentPage === page
                                     ? 'bg-[#4F46E5] text-white shadow-sm'
                                     : 'text-slate-600 border border-transparent hover:border-slate-200 hover:bg-slate-50'
                                     }`}
@@ -135,7 +138,9 @@ export default function AllCasinoSection({
                         ))}
 
                         <button
-                            className="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50 disabled:opacity-40 disabled:hover:bg-transparent transition-colors"
+                            type="button"
+                            aria-label="Next page"
+                            className="w-9 h-9 flex items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:hover:bg-transparent transition-colors cursor-pointer"
                             onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
                             disabled={currentPage === totalPages}
                         >

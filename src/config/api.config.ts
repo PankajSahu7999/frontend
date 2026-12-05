@@ -48,7 +48,7 @@ export const API_ENDPOINTS = {
   // Casinos
   CASINOS: '/casinos',
   CASINO_BY_ID: (id: string) => `/casinos/${id}`,
-  FEATURED_CASINOS: '/casinos/featured',
+  FEATURED_CASINOS: '/casinos?featured=true',
   
   // Bonuses
   BONUSES: '/bonuses',

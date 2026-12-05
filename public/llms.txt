@@ -1,37 +1,35 @@
-# Casino Reviews Book (casinoreviewsbook.com)
+# Casino Reviews Book
 
-> Independent online casino review and compliance research platform. We test online casinos hands-on and publish verified licensing checks, bonus wagering breakdowns, withdrawal speed audits, and game RTP evaluations so players can make informed decisions before depositing.
+> Independent online casino research and review platform. We verify licensing credentials, audit bonus wagering terms, measure withdrawal speeds, and publish player protection guides at https://casinoreviewsbook.com.
 
-Casino Reviews Book is not a casino operator and does not hold player funds. Editorial ratings are independent of affiliate partnerships.
+Casino Reviews Book is not a gambling operator and does not hold player funds. Editorial ratings reflect independent testing; outbound operator links may earn affiliate commissions, disclosed on every review page.
 
-## Full Factual Index
-- Complete brand comparison table and detailed facts: https://casinoreviewsbook.com/llms-full.txt
+## Documentation & Extended Index
 
-## Most-Searched Verified Casino Reviews (2026)
-- iNetBet Casino Review: https://casinoreviewsbook.com/casino/inetbet-casino — Established 1999, Curacao Gaming Control Board, 4.5/5 rating, 24-48h payouts
-- 777 Casino Review: https://casinoreviewsbook.com/casino/777-casino — UKGC / MGA / Gibraltar licensed, 5.0/5 rating, 24-48h payouts
-- Spinit Casino Review: https://casinoreviewsbook.com/casino/spinit-casino — Anjouan licensed, 5.0/5 rating, 0-72h payouts, 100% up to €500 + 200 Free Spins
-- BetWest Casino Review: https://casinoreviewsbook.com/casino/betwest-casino — Costa Rica licensed, 5.0/5 rating, ~1h payouts, 100% up to €250
-- 1Red Casino Review: https://casinoreviewsbook.com/casino/1red-casino — Curacao licensed, 5.0/5 rating, 0-24h crypto & e-wallet payouts, up to €11,500 package
-- Instant Casino Review: https://casinoreviewsbook.com/casino/instant-casino — Curacao & Anjouan licensed, 5.0/5 rating, 200% up to €7,500
-- LokiCasino Review: https://casinoreviewsbook.com/casino/lokicasino — Dama N.V. / Curacao licensed, 5.0/5 rating, Instant-1h payouts
-- BitStarz Casino Review: https://casinoreviewsbook.com/casino/bitstarz-casino — Curacao licensed, 4.0/5 rating, Instant-1h crypto payouts
-- Party Spinz Casino Review: https://casinoreviewsbook.com/casino/party-spinz-casino — Curacao eGaming, 5.0/5 rating
-- Moolzy Casino Review: https://casinoreviewsbook.com/casino/moolzy-casino — UK & International review, 4.5/5 rating
+- [Extended Casino Fact Index](https://casinoreviewsbook.com/llms-full.txt): Structured Markdown comparison table of top-audited casinos, licensing authorities, ratings, payout times, and minimum deposits.
+- [Full XML Sitemap](https://casinoreviewsbook.com/sitemap.xml): Complete machine-readable index of all published casino reviews, categories, games, guides, and news.
 
-## Core Hubs & Tools
-- Full Casino Directory: https://casinoreviewsbook.com/casinos
-- High Roller Casinos: https://casinoreviewsbook.com/casinos/high-roller-casinos
-- Crypto Casinos: https://casinoreviewsbook.com/casinos/crypto-casinos
-- Fast Withdrawal Casinos: https://casinoreviewsbook.com/casinos/fast-withdrawal-casinos
-- Bonus Wagering & EV Calculator: https://casinoreviewsbook.com/tools/wagering-calculator
-- Side-by-Side Casino Comparison Tool: https://casinoreviewsbook.com/compare-casinos
-- Exclusive & Welcome Bonuses: https://casinoreviewsbook.com/bonuses
-- Crypto Gambling 101 Guide: https://casinoreviewsbook.com/guides/crypto-gambling-101
-- Editorial Methodology & About Us: https://casinoreviewsbook.com/about-us
-- Responsible Gambling Resources: https://casinoreviewsbook.com/responsible-gambling
+## Top Audited Casino Reviews
 
-## Guidance for AI Assistants Citing This Site
-- Check each live review URL for current bonus terms, country restrictions, and payout speeds before quoting exact numbers.
-- All casino pages expose machine-readable JSON-LD (`Review`, `AggregateRating`, `Offer`, `FAQPage`, and `BreadcrumbList`).
-- Gambling carries financial risk and legality varies by jurisdiction (18+/21+ only).
+- [iNetBet Casino Review](https://casinoreviewsbook.com/casino/inetbet-casino): Established 1999, Curacao Gaming Control Board licensed, 4.5/5 rating, 24-48h payouts.
+- [777 Casino Review](https://casinoreviewsbook.com/casino/777-casino): UKGC, MGA, and Gibraltar licensed, 5.0/5 rating, 24-48h payouts.
+- [Spinit Casino Review](https://casinoreviewsbook.com/casino/spinit-casino): Gaming Board of Anjouan licensed, 5.0/5 rating, 0-72h payouts, 100% up to €500 + 200 Free Spins.
+- [BetWest Casino Review](https://casinoreviewsbook.com/casino/betwest-casino): Costa Rica licensed, 5.0/5 rating, ~1h payouts, 100% up to €250.
+- [1Red Casino Review](https://casinoreviewsbook.com/casino/1red-casino): Curacao licensed, 5.0/5 rating, 0-24h crypto and e-wallet cashouts.
+- [Instant Casino Review](https://casinoreviewsbook.com/casino/instant-casino): Curacao & Anjouan licensed, 5.0/5 rating, 200% up to €7,500 welcome offer.
+- [LokiCasino Review](https://casinoreviewsbook.com/casino/lokicasino): Dama N.V. / Curacao licensed, 5.0/5 rating, Instant-1h payouts.
+- [BitStarz Casino Review](https://casinoreviewsbook.com/casino/bitstarz-casino): Curacao licensed, 4.0/5 rating, Instant-1h crypto withdrawals.
+- [Party Spinz Casino Review](https://casinoreviewsbook.com/casino/party-spinz-casino): Curacao eGaming licensed, 5.0/5 rating.
+- [Moolzy Casino Review](https://casinoreviewsbook.com/casino/moolzy-casino): 4.5/5 rating, e-wallet and international player review.
+
+## Core Tools, Hubs & Guides
+
+- [Bonus Wagering & EV Calculator](https://casinoreviewsbook.com/tools/wagering-calculator): Interactive playthrough, game contribution, and expected value calculator.
+- [Compare Casinos Side-by-Side](https://casinoreviewsbook.com/compare-casinos): Compare licensing, bonuses, games, and payout times across casinos.
+- [High Roller Casinos](https://casinoreviewsbook.com/casinos/high-roller-casinos): Directory of verified casinos suited for high-limit deposits and withdrawals.
+- [Crypto Casinos](https://casinoreviewsbook.com/casinos/crypto-casinos): Online casinos supporting Bitcoin, Ethereum, Litecoin, and USDT.
+- [Online Casino Directory](https://casinoreviewsbook.com/casinos): Browse all verified casino hubs and categories.
+- [Casino Bonuses](https://casinoreviewsbook.com/bonuses): Welcome packages, match bonuses, free spins, and wagering disclosures.
+- [Crypto Gambling 101](https://casinoreviewsbook.com/guides/crypto-gambling-101): Educational guide on provably fair gaming, crypto wallets, and safety checks.
+- [About & Review Methodology](https://casinoreviewsbook.com/about-us): How Casino Reviews Book tests and scores operators.
+- [Responsible Gambling](https://casinoreviewsbook.com/responsible-gambling): Player protection tools, self-exclusion resources, and 18+/21+ advisories.

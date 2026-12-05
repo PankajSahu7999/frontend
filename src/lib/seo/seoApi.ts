@@ -21,7 +21,7 @@ export async function getNewsBySlug(slug: string) {
 
     // 2. Fallback to list search
     const res = await fetch(`${baseUrl}/news`, {
-      cache: 'no-store',
+      next: { revalidate: 120 },
     });
 
     if (!res.ok) return null;
@@ -60,7 +60,7 @@ export async function getAllCasinos() {
   try {
     const res = await fetch(`${API_CONFIG.baseURL}/casinos`, {
       next: {
-        revalidate: 3600,
+        revalidate: 300,
       },
     });
 

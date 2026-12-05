@@ -279,7 +279,7 @@ export function Footer() {
                 <li><Link href="/provably-fair">Provably fair</Link></li>
               </ul>
               <div className="flex gap-5 mt-8">
-                <Link href="#" aria-label="Join our Discord community">
+                <a href="https://t.me/casinoreviewsbook" target="_blank" rel="noopener noreferrer" aria-label="Join our Telegram community">
                   <Image
                     src="/icons/discord.png"
                     alt="Casino Reviews Book Discord Community"
@@ -287,9 +287,9 @@ export function Footer() {
                     height={24}
                     loading="lazy"
                   />
-                </Link>
+                </a>
 
-                <Link href="#" aria-label="Follow us on Instagram">
+                <a href="https://www.instagram.com/casinoreviewsbook" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
                   <Image
                     src="/icons/instagram.png"
                     alt="Casino Reviews Book Instagram Profile"
@@ -297,9 +297,9 @@ export function Footer() {
                     height={24}
                     loading="lazy"
                   />
-                </Link>
+                </a>
 
-                <Link href="#" aria-label="Follow us on Twitter">
+                <a href="https://twitter.com/casinoreviewsbook" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
                   <Image
                     src="/icons/twitter.png"
                     alt="Casino Reviews Book Twitter Account"
@@ -307,7 +307,7 @@ export function Footer() {
                     height={24}
                     loading="lazy"
                   />
-                </Link>
+                </a>
               </div>
             </div>
 
@@ -319,7 +319,7 @@ export function Footer() {
         <div className="mt-12 border-t border-slate-200/90 pt-6 pb-2">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left">
             {/* Left: Copyright */}
-            <div className="text-xs text-slate-500 font-medium">
+            <div className="text-xs text-slate-600 font-medium">
               <span>© {new Date().getFullYear()} Casino Reviews Book. All rights reserved.</span>
             </div>
 
@@ -381,7 +381,7 @@ export function Footer() {
               >
                 <div className="flex flex-col text-left leading-[1.05]">
                   <span className="text-[9px] font-black tracking-wider text-slate-800 uppercase">GAMBLING</span>
-                  <span className="text-[8px] font-bold tracking-widest text-slate-500 uppercase">COMMISSION</span>
+                  <span className="text-[8px] font-bold tracking-widest text-slate-700 uppercase">COMMISSION</span>
                 </div>
               </a>
             </div>

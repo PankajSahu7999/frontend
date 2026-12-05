@@ -74,8 +74,9 @@ export function BonuesSection2() {
                 src="/images/challenges-icons.png"
                 alt="Diamond, Star Coin, x10 Multiplier, Crown"
                 fill
+                sizes="(max-width: 639px) 280px, 520px"
+                loading="lazy"
                 className="object-contain sm:object-right-center"
-                priority
               />
             </div>
 

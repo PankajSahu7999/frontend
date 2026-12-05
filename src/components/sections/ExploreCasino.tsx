@@ -85,17 +85,21 @@ export default function ExploreCasinoSection({
               className="hidden md:flex items-center bg-white px-4 py-2 rounded-full text-sm font-medium shadow-sm text-[#16171D] hover:text-[#2E68FB] transition-colors"
             >
               See all
-              <span className="ml-2 text-[#98A2B3]">{rawCasinos.length}</span>
+              <span className="ml-2 text-[#475467]">{rawCasinos.length}</span>
             </Link>
             <button
-              className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm border border-gray-100"
+              type="button"
+              aria-label="Scroll left"
+              className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm border border-gray-100 cursor-pointer"
               onClick={scrollLeft}
             >
               <ChevronLeft size={18} className="text-[#16171D]" />
             </button>
 
             <button
-              className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm border border-gray-100"
+              type="button"
+              aria-label="Scroll right"
+              className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm border border-gray-100 cursor-pointer"
               onClick={scrollRight}
             >
               <ChevronRight size={18} className="text-[#16171D]" />

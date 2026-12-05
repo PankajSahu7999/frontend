@@ -303,8 +303,10 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
 
                     {/* Close button on mobile */}
                     <button
+                        type="button"
+                        aria-label="Close sidebar"
                         onClick={onClose}
-                        className="lg:hidden w-8 h-8 rounded-full bg-white/80 flex items-center justify-center text-slate-500 hover:bg-white shrink-0"
+                        className="lg:hidden w-9 h-9 rounded-full bg-white/80 flex items-center justify-center text-slate-700 hover:bg-white shrink-0 cursor-pointer"
                     >
                         <X size={18} />
                     </button>
@@ -425,9 +427,9 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
 
                     {/* Live Platform Stats */}
                     <div className="bg-white/40 border border-slate-200/40 rounded-xl p-3 my-4 text-left shrink-0">
-                        <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Live Platform Stats</p>
+                        <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">Live Platform Stats</p>
                         <div className="mt-2 space-y-1">
-                            <p className="text-[13px] text-slate-600 font-medium">Active Players: <span className="text-emerald-500 font-semibold">14,204</span></p>
+                            <p className="text-[13px] text-slate-600 font-medium">Active Players: <span className="text-emerald-700 font-semibold">14,204</span></p>
                             <p className="text-[13px] text-slate-600 font-medium">24h Payouts: <span className="text-[#3B6BFF] font-semibold">$1.2M</span></p>
                         </div>
                     </div>
@@ -446,9 +448,9 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
                             <div className="absolute inset-0 rounded-[20px] bg-[linear-gradient(180deg,rgba(58,62,69,0.0001)_0%,rgba(27,29,33,0.92)_56%)]" />
 
                             <div className="absolute inset-0 z-10 flex flex-col justify-end items-center pb-6 px-4 text-center">
-                                <h3 className="text-white text-[16px] font-semibold leading-tight">Sign up and<br />Earn Now</h3>
+                                <p className="text-white text-[16px] font-semibold leading-tight">Sign up and<br />Earn Now</p>
                                 <p className="text-white/80 text-[12px] leading-snug mt-2 max-w-[160px]">Share your referral code and bank an easy $100.</p>
-                                <button className="mt-4 w-[144px] h-[38px] rounded-[20px] px-4 flex items-center justify-center text-[13px] font-semibold text-white bg-[linear-gradient(180deg,#CDDCFB_0%,#588CF3_100%)] shadow-[0_6px_15px_rgba(88,140,243,0.35)] transition-transform active:scale-95">
+                                <button type="button" className="mt-4 w-[144px] h-[38px] rounded-[20px] px-4 flex items-center justify-center text-[13px] font-semibold text-white bg-[linear-gradient(180deg,#3B7BFF_0%,#1D4ED8_100%)] shadow-[0_6px_15px_rgba(37,99,235,0.35)] transition-transform active:scale-95 cursor-pointer">
                                     Register now
                                 </button>
                             </div>
@@ -457,25 +459,29 @@ export default function Sidebar({ open, onClose }: SidebarProps) {
 
                     {/* Legal Text */}
                     <div className="text-center py-2 shrink-0">
-                        <p className="text-[11px] text-slate-400 leading-normal max-w-[200px] mx-auto">18+ Only. Please play responsibly. Terms and Conditions apply.</p>
+                        <p className="text-[11px] text-slate-600 leading-normal max-w-[200px] mx-auto">18+ Only. Please play responsibly. Terms and Conditions apply.</p>
                     </div>
 
                     {/* Support Section */}
                     <div
                         className="mt-2 h-[100px] rounded-tl-[12px] rounded-tr-[12px] shrink-0 relative bg-[#EEF3FE] flex items-center justify-center gap-3 before:content-[''] before:absolute before:top-0 before:left-1/2 before:-translate-x-1/2 before:w-[212px] before:h-[2px] before:[background:radial-gradient(50%_50%_at_50%_50%,#588CF3_42.79%,#EEF3FE_100%)]"
                     >
-                        <Link href="/contact-us">
-                            <button className="w-[96px] h-[40px] rounded-[10px] bg-white shadow-sm flex items-center justify-center gap-2 text-[13px] font-medium text-slate-700 hover:bg-slate-50 transition-colors">
-                                <Headphones size={16} className="text-slate-500" />
-                                Support
-                            </button>
+                        <Link
+                            href="/contact-us"
+                            onClick={onClose}
+                            className="w-[96px] h-[40px] rounded-[10px] bg-white shadow-sm flex items-center justify-center gap-2 text-[13px] font-medium text-slate-700 hover:bg-slate-50 transition-colors"
+                        >
+                            <Headphones size={16} className="text-slate-600" />
+                            <span>Support</span>
                         </Link>
 
-                        <Link href="/contact-us">
-                            <button className="w-[96px] h-[40px] rounded-[10px] text-white text-[13px] font-medium flex items-center justify-center gap-2 bg-[linear-gradient(180deg,#CDDCFB_0%,#588CF3_100%)] shadow-[0_6px_15px_rgba(88,140,243,0.25)] hover:opacity-95 transition-opacity">
-                                <CircleHelp size={16} />
-                                Help
-                            </button>
+                        <Link
+                            href="/guides"
+                            onClick={onClose}
+                            className="w-[96px] h-[40px] rounded-[10px] text-white text-[13px] font-semibold flex items-center justify-center gap-2 bg-[linear-gradient(180deg,#3B7BFF_0%,#1D4ED8_100%)] shadow-[0_6px_15px_rgba(37,99,235,0.25)] hover:opacity-95 transition-opacity"
+                        >
+                            <CircleHelp size={16} />
+                            <span>Guides</span>
                         </Link>
                     </div>
                 </div>

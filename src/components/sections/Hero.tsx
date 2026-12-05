@@ -199,8 +199,10 @@ export function Hero({
           }
           fill
           priority
+          fetchPriority="high"
+          loading="eager"
           sizes="(max-width: 639px) 100vw, (max-width: 1279px) 100vw, 1280px"
-          className="object-cover object-center transition-opacity duration-500"
+          className="object-cover object-center"
         />
 
         {/* Responsive image overlays */}
@@ -229,23 +231,28 @@ export function Hero({
             <ChevronRight className="h-5 w-5" />
           </button>
 
-          <div className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/10 bg-black/60 px-3 py-2 backdrop-blur-md sm:bottom-4 sm:gap-2">
-            {slides.map((_, i) => (
-              <button
-                key={i}
-                type="button"
-                onClick={() => setCurrentSlide(i)}
-                aria-label={`Go to slide ${i + 1}`}
-                aria-current={
-                  i === currentSlide % slides.length ? "true" : undefined
-                }
-                className={`h-1.5 rounded-full transition-all duration-300 sm:h-2 ${
-                  i === currentSlide % slides.length
-                    ? "w-5 bg-amber-400 sm:w-6"
-                    : "w-1.5 bg-white/50 hover:bg-white/80 sm:w-2"
-                }`}
-              />
-            ))}
+          <div className="absolute bottom-2 left-1/2 z-20 flex -translate-x-1/2 items-center gap-1 rounded-full border border-white/10 bg-black/60 px-2 py-0.5 backdrop-blur-md sm:bottom-3">
+            {slides.map((_, i) => {
+              const active = i === currentSlide % slides.length;
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => setCurrentSlide(i)}
+                  aria-label={`Go to slide ${i + 1}`}
+                  aria-current={active ? "true" : undefined}
+                  className="min-w-[24px] min-h-[24px] flex items-center justify-center p-1 cursor-pointer"
+                >
+                  <span
+                    className={`block h-1.5 rounded-full transition-all duration-300 sm:h-2 ${
+                      active
+                        ? "w-5 bg-amber-400 sm:w-6"
+                        : "w-1.5 bg-white/60 hover:bg-white sm:w-2"
+                    }`}
+                  />
+                </button>
+              );
+            })}
           </div>
         </>
       )}

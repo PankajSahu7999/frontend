@@ -10,6 +10,8 @@ import {
 import JsonLd from "@/components/seo/JsonLd";
 import HomeContent from "./HomeContent";
 
+export const revalidate = 120;
+
 export const metadata = generateSEO({
   title: SITE.title,
   description: SITE.description,
