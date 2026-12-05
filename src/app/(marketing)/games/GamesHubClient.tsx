@@ -139,7 +139,7 @@ export default function GamesHubClient({
                 <Sparkles className="w-3.5 h-3.5" /> Featured Game
               </span>
               <span className="text-[11px] font-semibold text-gray-500">
-                Real Dealer Studios
+                KingMidas Games
               </span>
             </div>
 
@@ -151,8 +151,8 @@ export default function GamesHubClient({
               /> */}
 
               <Image
-                src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=800&auto=format&fit=crop&q=80"
-                alt="Hockey-themed visual for the Hockey Fever Roulette game"
+                src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?w=600&auto=format&fit=crop&q=80"
+                alt="Fruit Roulette online casino game"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"
                 className="object-cover"
@@ -161,17 +161,17 @@ export default function GamesHubClient({
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-3">
                 <div>
                   <h4 className="font-bold text-white text-base leading-tight">
-                    Hockey Fever Roulette
+                    Fruit Roulette
                   </h4>
                   <p className="text-[11px] text-blue-200 mt-0.5">
-                    RTP: 97.3% • European Single Zero
+                    RTP: 97.2% • Online Roulette
                   </p>
                 </div>
               </div>
             </div>
 
             <Link
-              href="/games/hockey-fever-roulette"
+              href="/games/fruit-roulette"
               className="w-full py-2.5 rounded-xl text-[#16171D] text-xs font-bold flex items-center justify-center gap-2 shadow-xs transition"
               style={{
                 background: "linear-gradient(180deg, #FFE11F 0%, #FF8533 100%)",
@@ -864,10 +864,10 @@ export default function GamesHubClient({
                   limits, and free demo launchers.
                 </p>
                 <Link
-                  href="/games/hockey-fever-roulette"
+                  href="/games/fruit-roulette"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2E68FB] hover:underline"
                 >
-                  <span>View Hockey Fever Roulette</span>
+                  <span>View Fruit Roulette</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

@@ -133,6 +133,7 @@
 // }
 
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { generateSEO, getBettingCategoryBySlug } from "@/lib/seo";
 import BettingClient from "./BettingClient";
 import {
@@ -189,6 +190,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { slug } = await params;
   const data = await getBettingCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
   const graph = buildSchemaGraph({
     webpage: webpageSchema({
       url: `https://casinoreviewsbook.com/betting/${slug}/`,

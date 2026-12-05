@@ -133,6 +133,7 @@
 // }
 
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { generateSEO, getCasinoCategoryBySlug } from "@/lib/seo";
 import SlotsCategoryClient from "./SlotsCategoryClient";
 import {
@@ -154,6 +155,9 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
 
   if (!data?.category) {
     return generateSEO({
@@ -188,34 +192,34 @@ export default async function Page({ params }: Props) {
 
   const graph = buildSchemaGraph({
     webpage: webpageSchema({
-      url: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+      url: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
       title: `Best ${data?.category?.name} Slots Sites (2026) - Play Real Money ${data?.category?.name}`,
       description: `Discover top-rated online casinos offering verified ${data?.category?.name} slot machines. Compare payout percentages (RTP), maximum win potential, and claim free spins.`,
     }),
     collectionPage: collectionPageSchema({
-      pageUrl: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+      pageUrl: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
       title: `${data.category.name} Slots`,
       description: `Collection of trusted casinos offering ${data.category.name} slot games.`,
     }),
     breadcrumb: breadcrumbSchema({
-      pageUrl: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+      pageUrl: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
       items: [
         {
           name: "Home",
-          url: "https://casinoreviewbook.com",
+          url: "https://casinoreviewsbook.com",
         },
         {
           name: "Slots",
-          url: "https://casinoreviewbook.com/slots",
+          url: "https://casinoreviewsbook.com/slots",
         },
         {
           name: data.category.name,
-          url: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+          url: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
         },
       ],
     }),
     itemList: itemListSchema({
-      pageUrl: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+      pageUrl: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
       itemListName: `${data.category.name} Slots`,
       items:
         data.casinos?.map((casino: any, index: number) => ({
@@ -225,7 +229,7 @@ export default async function Page({ params }: Props) {
         })) ?? [],
     }),
     faq: faqSchema({
-      pageUrl: `https://casinoreviewbook.com/slots/${data?.category?.slug || slug}`,
+      pageUrl: `https://casinoreviewsbook.com/slots/${data?.category?.slug || slug}`,
       faqs: [
         {
           question: "How do I claim a free spin bonus?",

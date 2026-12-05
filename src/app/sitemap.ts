@@ -91,6 +91,7 @@ import {
   getAllCasinos,
   getAllCategories,
   getAllGuides,
+  getAllGames,
 } from "@/lib/seo/seoApi";
 
 type SitemapRecord = {
@@ -98,6 +99,10 @@ type SitemapRecord = {
   updated_at?: string | Date | null;
   created_at?: string | Date | null;
   published_at?: string | Date | null;
+  content_sections?: unknown[];
+  _count?: {
+    casinos?: number;
+  };
 };
 
 function validDate(
@@ -172,18 +177,34 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: path === "" ? 1 : 0.7,
   }));
 
-  const [news, casinos, categories, guides] = await Promise.all([
+  const [news, casinos, categories, guides, games] = await Promise.all([
     getAllNews(),
     getAllCasinos(),
     getAllCategories(),
     getAllGuides(),
+    getAllGames(),
   ]);
+
+  // Keep only populated casino categories (or high-priority landing pages like high-roller-casinos)
+  // so 0-casino boilerplate category pages do not dilute crawl budget.
+  const indexableCategories = (Array.isArray(categories) ? categories : []).filter(
+    (cat: SitemapRecord) => {
+      if (!cat?.slug) return false;
+      if (cat.slug === "high-roller-casinos") return true;
+      const hasCount = typeof cat._count?.casinos === "number";
+      if (hasCount) {
+        return (cat._count?.casinos ?? 0) > 0 || (cat.content_sections?.length ?? 0) > 0;
+      }
+      return true;
+    }
+  );
 
   return [
     ...staticEntries,
     ...toEntries(news as SitemapRecord[], "/news", 0.8, "daily"),
     ...toEntries(casinos as SitemapRecord[], "/casino", 0.9, "weekly"),
-    ...toEntries(categories as SitemapRecord[], "/casinos", 0.8, "weekly"),
+    ...toEntries(indexableCategories as SitemapRecord[], "/casinos", 0.8, "weekly"),
     ...toEntries(guides as SitemapRecord[], "/guides", 0.8, "weekly"),
+    ...toEntries(games as SitemapRecord[], "/games", 0.8, "weekly"),
   ];
 }

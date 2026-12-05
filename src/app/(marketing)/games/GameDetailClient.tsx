@@ -291,7 +291,7 @@ export default function GameDetailClient({
           {sponsoredSlots.map((slot, idx) => (
             <Link
               key={idx}
-              href={`/games/${slot.slug || "hockey-fever-roulette"}`}
+              href={`/games/${slot.slug || "fruit-roulette"}`}
               className="card-animated-border rounded-[20px] p-[2px] cursor-pointer flex flex-col h-full group"
             >
               <div

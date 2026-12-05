@@ -148,3 +148,21 @@ export async function getAllGuides() {
   }
 }
 
+
+export async function getAllGames() {
+  try {
+    const baseUrl = API_CONFIG.baseURL || process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
+    const res = await fetch(`${baseUrl}/games`, {
+      next: {
+        revalidate: 3600,
+      },
+    });
+
+    if (!res.ok) return [];
+    const data = await res.json();
+    return Array.isArray(data) ? data : (data?.games || []);
+  } catch (error) {
+    console.error("Games fetch error", error);
+    return [];
+  }
+}

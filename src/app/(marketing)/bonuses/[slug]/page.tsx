@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { generateSEO, getCasinoCategoryBySlug } from "@/lib/seo";
 import BonusCategoryClient from "./BonusCategoryClient";
 import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
@@ -50,6 +51,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BonusCategoryPage({ params }: Props) {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
 
   const graph = buildSchemaGraph({
     webpage: webpageSchema({

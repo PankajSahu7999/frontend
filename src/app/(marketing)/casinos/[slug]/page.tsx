@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 import CasinoClient from "./CasinoClient";
 import { getCasinoCategoryBySlug } from "@/lib/seo/seoApi";
 import { generateSEO } from "@/lib/seo";
@@ -56,6 +57,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CategoryCasinoPage({ params }: Props) {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
 
   const categoryName = data?.category?.name || "Online";
 

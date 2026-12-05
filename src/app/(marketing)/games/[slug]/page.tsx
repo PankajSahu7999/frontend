@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { generateSEO, getCasinoCategoryBySlug } from "@/lib/seo";
 import { buildApiUrl } from "@/config/api.config";
 import GamesCategoryClient from "./GamesCategoryClient";
@@ -133,37 +134,40 @@ export default async function Page({ params }: Props) {
 
   // 2. Otherwise render category list
   const data = await getCasinoCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
 
   const graph = buildSchemaGraph({
     webpage: webpageSchema({
-      url: `https://casinoreviewbook.com/games/${slug}`,
+      url: `https://casinoreviewsbook.com/games/${slug}`,
       title: `Best Play Real Money ${data?.category?.name} Games`,
       description: `Discover the top-rated online casinos offering ${data?.category?.name}. Read detailed mechanics guidelines, RTP percentages, volatility breakdowns, and claim free spin bonuses.`,
     }),
     collectionPage: collectionPageSchema({
-      pageUrl: `https://casinoreviewbook.com/games/${slug}`,
+      pageUrl: `https://casinoreviewsbook.com/games/${slug}`,
       title: `${data?.category?.name} Games`,
       description: `Collection of trusted casinos featuring ${data?.category?.name} games.`,
     }),
     breadcrumb: breadcrumbSchema({
-      pageUrl: `https://casinoreviewbook.com/games/${slug}`,
+      pageUrl: `https://casinoreviewsbook.com/games/${slug}`,
       items: [
         {
           name: "Home",
-          url: "https://casinoreviewbook.com",
+          url: "https://casinoreviewsbook.com",
         },
         {
           name: "Games",
-          url: "https://casinoreviewbook.com/games",
+          url: "https://casinoreviewsbook.com/games",
         },
         {
           name: data?.category?.name || slug,
-          url: `https://casinoreviewbook.com/games/${slug}`,
+          url: `https://casinoreviewsbook.com/games/${slug}`,
         },
       ],
     }),
     itemList: itemListSchema({
-      pageUrl: `https://casinoreviewbook.com/games/${slug}`,
+      pageUrl: `https://casinoreviewsbook.com/games/${slug}`,
       itemListName: `${data?.category?.name} Casinos List`,
       items:
         data.casinos?.map((casino: any, index: number) => ({
@@ -173,7 +177,7 @@ export default async function Page({ params }: Props) {
         })) ?? [],
     }),
     faq: faqSchema({
-      pageUrl: `https://casinoreviewbook.com/games/${slug}`,
+      pageUrl: `https://casinoreviewsbook.com/games/${slug}`,
       faqs: [
         {
           question: `What is ${data?.category?.name}?`,
