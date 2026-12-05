@@ -41,7 +41,7 @@ export async function getAllNews() {
   try {
     const baseUrl = API_CONFIG.baseURL || process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
     const res = await fetch(`${baseUrl}/news`, {
-      cache: 'no-store',
+      next: { revalidate: 120 },
     });
 
     if (!res.ok) {

@@ -1,31 +1,28 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import dynamic from 'next/dynamic';
 import { Hero } from "@/components/sections/Hero";
+import TrustEvidenceStrip from "@/components/sections/TrustEvidenceStrip";
 import CasinoFilter, { AdvancedFilterState } from "@/components/sections/CasinoFilter";
 import NewCasinoSection from "@/components/sections/NewCasino";
 import CategorySection from "@/components/sections/CategorySection";
+import ExploreCasinoSection from "@/components/sections/ExploreCasino";
+import CompareByNeedSection from "@/components/sections/CompareByNeedSection";
+import PopularCasinoSection from "@/components/sections/PopularCasinoSection";
+import CasinoShowsSection from "@/components/sections/CasinoShowsSection";
+import CountryLegalSection from "@/components/sections/CountryLegalSection";
+import SpinRallySection from "@/components/sections/SpinRallySection";
+import { BonuesSection2 } from "@/components/sections/BonusSection2";
+import AllCasinoSection from "@/components/sections/AllCasinoSection";
 import { useAppDispatch, useCasinos } from "@/hooks/useRedux";
 import { filterCasinosByTags, filterCasinosAdvanced, setInitialCasinos } from "@/store/slices/casinoSlice";
 import { setInitialNews } from "@/store/slices/newsSlice";
-
-// Defer below-the-fold sections for code-splitting while preserving SSR HTML for SEO
-const TrustEvidenceStrip = dynamic(() => import("@/components/sections/TrustEvidenceStrip"), { ssr: true });
-const ExploreCasinoSection = dynamic(() => import("@/components/sections/ExploreCasino"), { ssr: true });
-const CompareByNeedSection = dynamic(() => import("@/components/sections/CompareByNeedSection"), { ssr: true });
-const PopularCasinoSection = dynamic(() => import("@/components/sections/PopularCasinoSection"), { ssr: true });
-const CasinoShowsSection = dynamic(() => import("@/components/sections/CasinoShowsSection"), { ssr: true });
-const CountryLegalSection = dynamic(() => import("@/components/sections/CountryLegalSection"), { ssr: true });
-const SpinRallySection = dynamic(() => import("@/components/sections/SpinRallySection"), { ssr: true });
-const BonuesSection2 = dynamic(() => import("@/components/sections/BonusSection2").then(m => m.BonuesSection2), { ssr: true });
-const AllCasinoSection = dynamic(() => import("@/components/sections/AllCasinoSection"), { ssr: true });
-const NewsCarousel = dynamic(() => import("@/components/sections/NewsCarousel").then(m => m.NewsCarousel), { ssr: true });
-const TrendingReviewsSection = dynamic(() => import("@/components/sections/TrendingReviewsSection"), { ssr: true });
-const HomeSEOSection = dynamic(() => import("@/components/sections/HomeSEOSection").then(m => m.HomeSEOSection), { ssr: true });
-const ResponsiblePlayBanner = dynamic(() => import("@/components/sections/ResponsiblePlayBanner"), { ssr: true });
-const FAQSection = dynamic(() => import("@/components/sections/FAQSection").then(m => m.FAQSection), { ssr: true });
-const TelegramSection = dynamic(() => import("@/components/sections/TelegramSection").then(m => m.TelegramSection), { ssr: true });
+import { NewsCarousel } from "@/components/sections/NewsCarousel";
+import TrendingReviewsSection from "@/components/sections/TrendingReviewsSection";
+import { HomeSEOSection } from "@/components/sections/HomeSEOSection";
+import ResponsiblePlayBanner from "@/components/sections/ResponsiblePlayBanner";
+import { FAQSection } from "@/components/sections/FAQSection";
+import { TelegramSection } from "@/components/sections/TelegramSection";
 
 export default function HomeContent({
   initialCasinos = [],

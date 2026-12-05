@@ -42,7 +42,7 @@ export default function CasinoCardDisclaimer({
           e.stopPropagation();
           setIsModalOpen(true);
         }}
-        className="inline-flex items-center justify-center gap-1 text-[10px] text-slate-500 hover:text-blue-600 transition-colors group cursor-pointer"
+        className="inline-flex items-center justify-center gap-1 min-h-[24px] py-1 px-2 text-[10.5px] text-slate-600 hover:text-blue-700 transition-colors group cursor-pointer"
         title="Click to view full terms and conditions"
       >
         <span className="truncate max-w-[280px]">
