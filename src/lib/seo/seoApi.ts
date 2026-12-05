@@ -117,9 +117,7 @@ export async function getAllCategories() {
   try {
     const baseUrl = API_CONFIG.baseURL || process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
     const res = await fetch(`${baseUrl}/categories`, {
-      next: {
-        revalidate: 3600,
-      },
+      cache: 'no-store',
     });
 
     if (!res.ok) return [];
