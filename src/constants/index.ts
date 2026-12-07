@@ -47,9 +47,9 @@ export const SITE = {
   sameAs: [
     "https://casinoreviewsbook.com",
     "https://www.facebook.com/casinoreviewsbook",
-    "https://www.instagram.com/casinoreviewsbook",
+    "https://www.instagram.com/casinoreviewsbook/",
     "https://www.linkedin.com/company/casinoreviewsbook",
-    "https://www.youtube.com/@casinoreviewsbook",
+    "https://www.youtube.com/channel/UCASAFCinUIg0WegacWo-62g",
     "https://t.me/casinoreviewsbook",
     "https://twitter.com/casinoreviewsbook",
     "https://github.com/casinoreviewsbook",
