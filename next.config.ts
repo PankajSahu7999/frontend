@@ -114,6 +114,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/casinos/casinos-by-country',
+        destination: '/casinos-by-country',
+        permanent: true,
+      },
+      {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.casinoreviewsbook.com' }],
         destination: 'https://casinoreviewsbook.com/:path*',
