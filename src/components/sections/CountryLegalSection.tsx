@@ -21,7 +21,7 @@ export default function CountryLegalSection() {
       statusColor: 'bg-emerald-100 text-emerald-800 border-emerald-200',
       summary:
         'Research operators with mandatory UKGC oversight, strict GamStop integration, transparent RTP reporting, and certified debit-card banking.',
-      href: '/casinos/casinos-by-country',
+      href: '/casinos-by-country',
     },
     {
       countryCode: 'in',
@@ -31,7 +31,7 @@ export default function CountryLegalSection() {
       statusColor: 'bg-amber-100 text-amber-800 border-amber-200',
       summary:
         'Understand evolving state-level gambling legislation (e.g. Sikkim, Goa) and online money gaming regulations before researching operators.',
-      href: '/casinos/casinos-by-country',
+      href: '/casinos-by-country',
     },
     {
       countryCode: 'ru',
@@ -41,7 +41,7 @@ export default function CountryLegalSection() {
       statusColor: 'bg-rose-100 text-rose-800 border-rose-200',
       summary:
         'Explore statutory restrictions, payment processing regulations, and licensing rules under Roskomnadzor and central regulatory frameworks.',
-      href: '/casinos/casinos-by-country',
+      href: '/casinos-by-country',
     },
   ];
 
@@ -69,7 +69,7 @@ export default function CountryLegalSection() {
         </div>
 
         <Link
-          href="/casinos/casinos-by-country"
+          href="/casinos-by-country"
           className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2E68FB] hover:underline"
         >
           <span>Browse All Supported Countries</span>

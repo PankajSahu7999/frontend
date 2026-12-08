@@ -55,7 +55,7 @@ const menuItems = [
             { name: 'Live Dealer Casinos', href: '/casinos/live-dealer-casinos' },
             { name: 'Licensed Casinos', href: '/casinos/licensed-casinos' },
             { name: 'Trusted Casinos', href: '/casinos/trusted-casinos' },
-            { name: 'Casinos by Country', href: '/casinos/casinos-by-country' },
+            { name: 'Casinos by Country', href: '/casinos-by-country' },
             { name: 'Casinos by Deposit Method', href: '/casinos/casinos-by-deposit-method' },
             { name: 'Casinos by Game Provider', href: '/casinos/casinos-by-game-provider' },
             { name: 'Casinos by License', href: '/casinos/casinos-by-license' },

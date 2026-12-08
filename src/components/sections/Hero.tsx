@@ -73,7 +73,7 @@ export const HOMEPAGE_HERO_SLIDES: HeroSlideContent[] = [
     primaryCtaText: "Compare Casinos",
     primaryCtaHref: "/compare-casinos",
     secondaryCtaText: "Browse by Country",
-    secondaryCtaHref: "/casinos/casinos-by-country",
+    secondaryCtaHref: "/casinos-by-country",
     trustLine:
       "Research-led reviews • Country-aware information • Research-Based Information",
     bannerImage: "/images/hero/betting-hero.webp",

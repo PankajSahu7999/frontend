@@ -228,7 +228,7 @@ export function Footer() {
               <li><Link href="/casinos/real-money-casinos">Real Money Casinos</Link></li>
               <li><Link href="/casinos/crypto-casinos">Best Crypto Casinos</Link></li>
               <li><Link href="/casinos/fast-withdrawal-casinos">Fast Withdrawal</Link></li>
-              <li><Link href="/casinos/casinos-by-country">Casinos by Country</Link></li>
+              <li><Link href="/casinos-by-country">Casinos by Country</Link></li>
               <li><Link href="/casinos/mobile-casinos">Mobile Casinos</Link></li>
             </ul>
           </div>
