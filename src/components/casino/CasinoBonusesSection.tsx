@@ -207,8 +207,8 @@ export default function CasinoBonusesSection({
                  
                   <a
                     href={affiliateTarget}
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    target={affiliateTarget === '#' ? undefined : '_blank'}
+                    rel={affiliateTarget === '#' ? undefined : 'nofollow noopener noreferrer'}
                     className="w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-[#0070EB] hover:bg-[#005ec7] active:scale-98 flex items-center justify-center gap-2 shadow-md shadow-blue-500/25 transition-all"
                   >
                     <span>Claim bonus</span>
@@ -276,8 +276,8 @@ export default function CasinoBonusesSection({
             <div className="mt-6 flex gap-3">
               <a
                 href={activeModalBonus.affiliate_url || defaultAffiliateUrl || '#'}
-                target="_blank"
-                rel="nofollow noopener noreferrer"
+                target={(activeModalBonus.affiliate_url || defaultAffiliateUrl) ? '_blank' : undefined}
+                rel={(activeModalBonus.affiliate_url || defaultAffiliateUrl) ? 'nofollow noopener noreferrer' : undefined}
                 className="flex-1 py-2.5 px-4 bg-[#0070EB] hover:bg-[#005ec7] text-white text-xs font-bold rounded-xl flex items-center justify-center gap-1.5 shadow-sm transition"
               >
                 <span>Claim This Bonus</span>

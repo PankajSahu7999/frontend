@@ -1,4 +1,6 @@
-import { generateSEO } from "@/lib/seo";
+import { generateSEO, getAllGuides } from "@/lib/seo";
+
+export const revalidate = 300;
 import HowToWinClient from "./HowToWinClient";
 import {
   breadcrumbSchema,
@@ -148,11 +150,12 @@ const graph = buildSchemaGraph({
   }) ?? undefined
 });
 
-export default function Page() {
+export default async function Page() {
+  const initialGuides = await getAllGuides().catch(() => []);
   return (
     <>
       <JsonLd data={graph} />
-      <HowToWinClient />
+      <HowToWinClient initialGuides={Array.isArray(initialGuides) ? initialGuides : []} />
     </>
   );
 }

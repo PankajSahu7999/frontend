@@ -88,8 +88,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? `Licensed by ${casino.license_authority.trim()}`
     : "Verified Licensing";
 
+  const baseTitle = `${casinoName} Review ${currentYear}${ratingFormatted}`;
+  const seoTitle = baseTitle.length <= 49 ? `${baseTitle} | Bonuses` : baseTitle;
+
   return generateSEO({
-    title: `${casinoName} Review ${currentYear}${ratingFormatted}: Is It Legit? Bonuses & Payout Speed`,
+    title: seoTitle,
 
     description:
       casino.meta_description?.trim() ||
@@ -135,7 +138,9 @@ export default async function Page({ params }: Props) {
       url: PAGE_URL,
       title:
         casino.meta_title?.trim() ||
-        `${casino.name} Review ${new Date().getFullYear()}: Is It Legit? Bonuses & Payout Speed`,
+        `${casino.name} Review ${new Date().getFullYear()}`,
+      datePublished: casino.created_at || undefined,
+      dateModified: casino.updated_at || casino.created_at || undefined,
       description:
         casino.meta_description?.trim() ||
         casino.overview?.trim() ||

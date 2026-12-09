@@ -664,6 +664,46 @@ export default function GamesHubClient({
         </section>
       )}
 
+      {/* 4.5 FEATURED & SPONSORED SLOTS */}
+      {recommended.sponsored && recommended.sponsored.length > 0 && (
+        <section className="mb-14">
+          <div className="mb-5">
+            <h2 className="font-poppins text-[22px] font-bold text-[#16171D]">
+              Featured Slot Releases
+            </h2>
+            <p className="text-xs sm:text-sm text-gray-500 mt-1">
+              Inspect certified RTP, volatility, and game features for trending slot releases.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {recommended.sponsored.map((game) => (
+              <Link
+                key={game.id}
+                href={`/games/${game.slug}`}
+                className="group flex items-center justify-between p-4 rounded-2xl border border-[#2E68FB30] hover:border-[#2E68FB] bg-white shadow-xs transition"
+              >
+                <div>
+                  <div className="text-sm font-bold text-[#16171D] group-hover:text-[#2E68FB] transition">
+                    {game.title}
+                  </div>
+                  <div className="text-xs text-gray-500 mt-0.5">
+                    {game.provider || "Featured Slot"}
+                  </div>
+                </div>
+                <div className="flex items-center gap-2 shrink-0">
+                  {game.rtp && (
+                    <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                      {game.rtp}
+                    </span>
+                  )}
+                  <ChevronRight className="w-4 h-4 text-gray-500 group-hover:text-[#2E68FB]" />
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* 5. EDITORIAL & STRATEGY GUIDE + TABLE OF CONTENTS */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16">
         {/* Main Article Text */}

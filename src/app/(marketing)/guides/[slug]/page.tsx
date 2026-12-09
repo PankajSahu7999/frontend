@@ -56,7 +56,7 @@ export async function generateMetadata({
   }
 
   const guide = data.guide;
-  const title = guide.meta_title || `${guide.title} | Casino Guides`;
+  const title = guide.meta_title || (guide.title.length <= 44 ? `${guide.title} | Casino Guides` : guide.title);
   const description =
     guide.meta_description ||
     guide.excerpt ||

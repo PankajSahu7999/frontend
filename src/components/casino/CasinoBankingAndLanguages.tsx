@@ -265,7 +265,7 @@ export default function CasinoBankingAndLanguages({ paymentMethods = [], languag
                 className="border border-slate-200/80 rounded-full px-4 py-2.5 flex items-center gap-2.5 bg-white text-[13px] font-medium text-slate-800 shadow-2xs hover:border-blue-400 hover:shadow-xs transition-all"
               >
                 <div className="w-5 h-5 rounded-full overflow-hidden shrink-0 flex items-center justify-center bg-slate-100">
-                  <CircleFlag countryCode={countryCode} className="w-5 h-5 object-cover" />
+                  <CircleFlag countryCode={countryCode} alt={`${lang} language flag`} className="w-5 h-5 object-cover" />
                 </div>
                 <span className="truncate">{lang}</span>
               </div>

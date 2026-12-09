@@ -164,3 +164,17 @@ export async function getAllGames() {
     return [];
   }
 }
+
+export async function getAllCasinosUncached() {
+  try {
+    const res = await fetch(`${API_CONFIG.baseURL}/casinos`, {
+      cache: 'no-store',
+    });
+    if (!res.ok) return [];
+    const data = await res.json();
+    return Array.isArray(data) ? data : (data?.casinos || []);
+  } catch (error) {
+    console.error("Uncached casinos fetch error", error);
+    return [];
+  }
+}

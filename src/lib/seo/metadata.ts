@@ -38,10 +38,15 @@ export function generateSEO({
     ? ogImage
     : `${siteUrl}${ogImage.startsWith("/") ? ogImage : `/${ogImage}`}`;
 
+  const safeDescription =
+    description && description.length > 155
+      ? description.slice(0, 152).replace(/\s+\S*$/, "") + "..."
+      : description;
+
   return {
     metadataBase: new URL(SITE.url),
     title,
-    description,
+    description: safeDescription,
     alternates: {
       canonical: url,
       languages: {
@@ -73,7 +78,7 @@ export function generateSEO({
 
     openGraph: {
       title,
-      description,
+      description: safeDescription,
       url,
       siteName: SITE.name,
       locale: SITE.locale || "en_US",
@@ -99,7 +104,7 @@ export function generateSEO({
       card: "summary_large_image",
       site: SITE.name,
       title,
-      description,
+      description: safeDescription,
       creator: SITE.author || SITE.name,
       images: [ogImage],
     },

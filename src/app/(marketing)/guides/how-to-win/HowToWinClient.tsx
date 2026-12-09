@@ -36,15 +36,17 @@ const CATEGORY_ORDER = [
   "More Guides",
 ];
 
-export default function HowToWinClient() {
-const [guides, setGuides] = useState<Guide[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
+export default function HowToWinClient({ initialGuides = [] }: { initialGuides?: Guide[] }) {
+  const [guides, setGuides] = useState<Guide[]>(initialGuides);
+  const [isLoading, setIsLoading] = useState(initialGuides.length === 0);
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
 
   useEffect(() => {
-    fetchGuides();
-  }, []);
+    if (initialGuides.length === 0) {
+      fetchGuides();
+    }
+  }, [initialGuides.length]);
 
   const fetchGuides = async () => {
     setIsLoading(true);

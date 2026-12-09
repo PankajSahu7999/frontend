@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { SITE } from "@/constants";
 import {
   getAllNews,
-  getAllCasinos,
+  getAllCasinosUncached,
   getAllCategories,
   getAllGuides,
   getAllGames,
@@ -96,7 +96,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const [news, casinos, categories, guides, games] = await Promise.all([
     getAllNews(),
-    getAllCasinos(),
+    getAllCasinosUncached(),
     getAllCategories(),
     getAllGuides(),
     getAllGames(),
@@ -104,9 +104,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Keep only populated casino categories (or high-priority landing pages like high-roller-casinos)
   // so 0-casino boilerplate category pages do not dilute crawl budget.
+  const excludedNonDirectorySlugs = new Set([
+    "mobile-casino",
+    "crypto-casino",
+    "online-games",
+    "video-slots",
+    "classic-slots",
+    "progressive-slots",
+    "new-slots",
+  ]);
   const indexableCategories = (Array.isArray(categories) ? categories : []).filter(
     (cat: SitemapRecord) => {
-      if (!cat?.slug) return false;
+      if (!cat?.slug || excludedNonDirectorySlugs.has(cat.slug)) return false;
       if (cat.slug === "high-roller-casinos") return true;
       const hasCount = typeof cat._count?.casinos === "number";
       if (hasCount) {

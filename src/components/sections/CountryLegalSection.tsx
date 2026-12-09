@@ -95,7 +95,7 @@ export default function CountryLegalSection() {
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-2.5">
                     <div className="w-7 h-7 rounded-full overflow-hidden shadow-xs border border-white shrink-0">
-                      <CircleFlag countryCode={region.countryCode} className="w-full h-full" />
+                      <CircleFlag countryCode={region.countryCode} alt={`${region.countryName} flag`} className="w-full h-full" />
                     </div>
                     <h3 className="font-poppins font-bold text-base text-[#16171D]">
                       {region.countryName}

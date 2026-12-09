@@ -240,7 +240,8 @@ export function Footer() {
             </h3>
 
             <ul className="space-y-2 text-[16px] text-[#333333]">
-              <li><Link href="/bonuses/casino-bonuses">Casino Bonuses</Link></li>
+              <li><Link href="/bonuses">All Casino Bonuses</Link></li>
+              <li><Link href="/bonuses/casino-bonuses">Featured Bonuses</Link></li>
               <li><Link href="/bonuses/welcome-bonuses">Welcome Bonuses</Link></li>
               <li><Link href="/bonuses/no-deposit-bonuses">No Deposit Bonuses</Link></li>
               <li><Link href="/bonuses/free-spins-bonuses">Free Spins</Link></li>

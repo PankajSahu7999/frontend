@@ -109,7 +109,7 @@ export default function AllCasinoSection({
             {totalPages > 1 && (
                 <div className="w-full flex flex-col sm:flex-row justify-between items-center mt-10 pt-6 border-t border-slate-200 gap-4">
                     <p className="text-sm text-slate-500 order-2 sm:order-1">
-                        Showing <span className="font-semibold text-slate-800">{displayCasinos.length}</span> of <span className="font-semibold text-slate-800">{displayCasinos.length}</span> verified platforms
+                        Showing <span className="font-semibold text-slate-800">{displayCasinos.length}</span> of <span className="font-semibold text-slate-800">{allCasinos.length}</span> verified platforms
                     </p>
 
                     <div className="flex items-center gap-1 order-1 sm:order-2">
@@ -146,6 +146,26 @@ export default function AllCasinoSection({
                         >
                             <ChevronRight size={18} />
                         </button>
+                    </div>
+                </div>
+            )}
+
+            {/* Complete SSR Casino Directory Index (ensures all active reviews have incoming internal links) */}
+            {allCasinos.length > itemsPerPage && (
+                <div className="w-full mt-8 pt-6 border-t border-slate-200/80">
+                    <h3 className="text-sm font-bold text-slate-800 mb-3">
+                        Complete Verified Casino Directory ({allCasinos.length})
+                    </h3>
+                    <div className="flex flex-wrap gap-2">
+                        {allCasinos.map((casino: any) => (
+                            <Link
+                                key={`dir-${casino.id || casino.slug}`}
+                                href={`/casino/${casino.slug}`}
+                                className="text-xs font-medium text-slate-700 hover:text-[#2E68FB] bg-white hover:bg-[#EEF4FF] border border-slate-200 hover:border-[#2E68FB] rounded-lg px-2.5 py-1.5 transition-colors"
+                            >
+                                {casino.name}
+                            </Link>
+                        ))}
                     </div>
                 </div>
             )}

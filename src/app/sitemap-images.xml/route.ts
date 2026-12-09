@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { SITE } from "@/constants";
-import { getAllCasinos, getAllNews, getAllGuides, getAllGames } from "@/lib/seo/seoApi";
+import { getAllCasinosUncached, getAllNews, getAllGuides, getAllGames } from "@/lib/seo/seoApi";
 
 function escapeXML(str: string): string {
   if (!str) return "";
@@ -21,12 +21,12 @@ function toAbsoluteUrl(baseUrl: string, img?: string | null): string | null {
   return `${baseUrl}/${trimmed}`;
 }
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
     const [casinosData, newsData, guidesData, gamesData] = await Promise.all([
-      getAllCasinos().catch(() => []),
+      getAllCasinosUncached().catch(() => []),
       getAllNews().catch(() => []),
       getAllGuides().catch(() => []),
       getAllGames().catch(() => []),
