@@ -311,7 +311,7 @@ export function Hero({
             /* Category page content */
             <>
               <h1 className="font-['Poppins'] text-[22px] font-black leading-tight tracking-tight text-white drop-shadow-lg sm:text-[38px] lg:text-[46px]">
-                Find The Best
+                Find The Best{" "}
                 <span className="mt-1 block bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 bg-clip-text text-transparent">
                   {title}
                 </span>
