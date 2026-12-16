@@ -26,8 +26,7 @@ export const metadata = generateSEO({
   ],
 });
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 60;
 
 const PAGE_URL = "https://casinoreviewsbook.com/news";
 

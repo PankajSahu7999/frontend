@@ -109,9 +109,9 @@ export async function getBettingCategoryBySlug(slug: string) {
   try {
     const baseUrl = API_CONFIG.baseURL || process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
     const res = await fetch(
-      `${baseUrl}/casinos/category/${slug}`,
+      `${baseUrl}/casinos/category/${slug}?slim=true`,
       {
-        cache: 'no-store',
+        next: { revalidate: 60 },
       },
     );
 
@@ -131,9 +131,9 @@ export async function getCasinoCategoryBySlug(slug: string) {
   try {
     const baseUrl = API_CONFIG.baseURL || process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
     const res = await fetch(
-      `${baseUrl}/casinos/category/${slug}`,
+      `${baseUrl}/casinos/category/${slug}?slim=true`,
       {
-        cache: 'no-store',
+        next: { revalidate: 60 },
       },
     );
 
