@@ -36,9 +36,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   
   const currentYear = new Date().getFullYear();
+  const isEmptyCategory =
+    (data.casinos?.length ?? 0) === 0 &&
+    (data.category?.content_sections?.length ?? 0) === 0;
 
   return generateSEO({
-    title: `Best ${data?.category?.name} ${currentYear} - Verified Ratings & Reviews`,
+    title: `Best ${data?.category?.name} ${currentYear} | Top Sites`,
+    noIndex: isEmptyCategory,
     description: `Discover the best ${data?.category?.name} with expert reviews, featuring top bonuses, free spins, welcome bonuses, supported games, payment methods, licensing information and fast withdrawals.`,
     path: `/casinos/${data.category.slug || slug}`,
     image: data?.category?.featured_image,

@@ -10,7 +10,7 @@ import { generateSEO, getAllNews } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = generateSEO({
-  title: "iGaming & Casino News | Latest Industry Updates, Trends & Insights",
+  title: "iGaming & Casino News | Industry Updates & Insights",
   description:
     "Discover the latest news and insights on iGaming and Casino. Stay informed with our comprehensive coverage of industry trends, player safety, and legal updates.",
   path: "/news",

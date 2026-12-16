@@ -51,7 +51,7 @@ export const SITE = {
     "https://www.linkedin.com/company/casinoreviewsbook",
     "https://www.youtube.com/channel/UCASAFCinUIg0WegacWo-62g",
     "https://t.me/casinoreviewsbook",
-    "https://twitter.com/casinoreviewsbook",
+    "https://x.com/casinoreviewsbook",
     "https://github.com/casinoreviewsbook",
   ],
 

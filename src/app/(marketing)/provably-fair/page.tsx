@@ -25,7 +25,7 @@ import {
 import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = generateSEO({
-  title: "Provably Fair Casinos: Complete Guide & Verification - Casino Reviews Book",
+  title: "Provably Fair Casinos: Verification & Guide",
   description:
     "Learn how Provably Fair algorithms work in crypto and online casinos. Understand SHA-256 hashes, server seeds, client seeds, and how to mathematically verify every bet outcome.",
   path: "/provably-fair",

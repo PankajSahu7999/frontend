@@ -32,8 +32,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     });
   }
 
+  const isEmptyCategory =
+    (data.casinos?.length ?? 0) === 0 &&
+    (data.category?.content_sections?.length ?? 0) === 0;
+
   return generateSEO({
-    title: `Best ${data?.category?.name} Casino Bonuses & Promotions (${new Date().getFullYear()})`,
+    title: `Best ${data?.category?.name} Bonuses (${new Date().getFullYear()})`,
+    noIndex: isEmptyCategory,
     description: `Compare the best ${data?.category?.name} casino bonuses — welcome offers, match bonuses, free spins, no-deposit deals, and cashback — all with transparent wagering terms.`,
     path: `/bonuses/${data.category.slug || slug}`,
     keywords: [

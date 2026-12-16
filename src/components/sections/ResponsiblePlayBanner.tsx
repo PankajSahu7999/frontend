@@ -40,7 +40,7 @@ export default function ResponsiblePlayBanner() {
               {/* Resource chips */}
               <div className="mt-5 flex flex-wrap gap-2.5">
                 <a
-                  href="https://www.begambleaware.org"
+                  href="https://www.gambleaware.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-[#2E68FB30] text-[#16171D] hover:text-[#2E68FB] transition shadow-2xs"
@@ -62,7 +62,7 @@ export default function ResponsiblePlayBanner() {
                 </a>
 
                 <a
-                  href="https://www.gamblingtherapy.org"
+                  href="https://gamblingtherapy.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-[#2E68FB30] text-[#16171D] hover:text-[#2E68FB] transition shadow-2xs"

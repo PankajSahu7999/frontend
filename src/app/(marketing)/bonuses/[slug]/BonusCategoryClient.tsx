@@ -113,8 +113,6 @@ export default function BonusCategoryClient({
 
       <BonuesSection2 />
 
-      <CasinoShowsSection casinos={filteredCasinos} />
-
       <AllCasinoSection casinos={filteredCasinos} />
 
       {/* Content Guide Section */}

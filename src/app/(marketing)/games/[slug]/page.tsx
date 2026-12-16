@@ -82,8 +82,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     });
   }
 
+  const isEmptyCategory =
+    (data.casinos?.length ?? 0) === 0 &&
+    (data.category?.content_sections?.length ?? 0) === 0;
+
   return generateSEO({
-    title: `Best ${data?.category?.name} Casinos (2026) - Play Real Money ${data?.category?.name} Games`,
+    title: `Best ${data?.category?.name} Casinos (${new Date().getFullYear()})`,
+    noIndex: isEmptyCategory,
     description: `Discover the top-rated online casinos offering ${data?.category?.name}. Read detailed mechanics guidelines, RTP percentages, volatility breakdowns, and claim free spin bonuses.`,
     path: `/games/${data.category.slug || slug}`,
     keywords: [

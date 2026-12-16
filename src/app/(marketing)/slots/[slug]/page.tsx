@@ -155,9 +155,6 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
-  if (!data?.category) {
-    notFound();
-  }
 
   if (!data?.category) {
     return generateSEO({
@@ -169,8 +166,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     });
   }
 
+  const isEmptyCategory =
+    (data.casinos?.length ?? 0) === 0 &&
+    (data.category?.content_sections?.length ?? 0) === 0;
+
   return generateSEO({
-    title: `Best ${data?.category?.name} Slots Sites (2026) - Play Real Money ${data?.category?.name}`,
+    title: `Best ${data?.category?.name} Slots (${new Date().getFullYear()})`,
+    noIndex: isEmptyCategory,
     description: `Discover top-rated online casinos offering verified ${data?.category?.name} slot machines. Compare payout percentages (RTP), maximum win potential, and claim free spins.`,
     path: `/slots/${data?.category?.slug || slug}`,
     keywords: [
@@ -189,6 +191,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { slug } = await params;
   const data = await getCasinoCategoryBySlug(slug);
+  if (!data?.category) {
+    notFound();
+  }
 
   const graph = buildSchemaGraph({
     webpage: webpageSchema({

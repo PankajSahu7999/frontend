@@ -11,7 +11,7 @@ import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata = generateSEO({
   title:
-    "Crypto Gambling 101: A Beginner's Guide to Bitcoin Casinos, Web3 & Provably Fair Gaming",
+    "Crypto Gambling 101: Bitcoin & Provably Fair Guide",
   description:
     "Learn crypto gambling from beginner to advanced. Discover the best crypto wallets, Bitcoin casinos, provably fair games, blockchain fees, deposits, withdrawals and security tips. Read our full guide.",
   path: "/guides/crypto-gambling-101",
@@ -36,7 +36,7 @@ export const metadata = generateSEO({
   ],
 });
 
-const PAGE_URL = "https://casinoreviewbook.com/guides/crypto-gambling-101/";
+const PAGE_URL = "https://casinoreviewsbook.com/guides/crypto-gambling-101/";
 
 const graph = buildSchemaGraph({
   webpage: webpageSchema({
@@ -49,11 +49,11 @@ const graph = buildSchemaGraph({
     items: [
       {
         name: "Home",
-        url: "https://casinoreviewbook.com",
+        url: "https://casinoreviewsbook.com",
       },
       {
         name: "Guides",
-        url: "https://casinoreviewbook.com/guides",
+        url: "https://casinoreviewsbook.com/guides",
       },
       {
         name: "Crypto Gambling 101",

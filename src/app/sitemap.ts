@@ -70,7 +70,12 @@ export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths = [
     "",
+    "/casinos",
     "/bonuses",
+    "/casino-bonuses",
+    "/games",
+    "/slots",
+    "/betting",
     "/news",
     "/compare-casinos",
     "/casinos-by-country",
@@ -116,7 +121,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const indexableCategories = (Array.isArray(categories) ? categories : []).filter(
     (cat: SitemapRecord) => {
       if (!cat?.slug || excludedNonDirectorySlugs.has(cat.slug)) return false;
-      if (cat.slug === "high-roller-casinos") return true;
       const hasCount = typeof cat._count?.casinos === "number";
       if (hasCount) {
         return (cat._count?.casinos ?? 0) > 0 || (cat.content_sections?.length ?? 0) > 0;

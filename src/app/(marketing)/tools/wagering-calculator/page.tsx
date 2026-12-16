@@ -13,7 +13,7 @@ import WageringCalculatorClient from "./WageringCalculatorClient";
 const PAGE_URL = `${SITE.url}/tools/wagering-calculator`;
 
 export const metadata: Metadata = generateSEO({
-  title: "Casino Bonus Wagering & EV Calculator (2026) — Free Rollover Tool",
+  title: "Casino Bonus Wagering & EV Calculator (2026)",
   description:
     "Calculate casino bonus playthrough requirements, expected value (EV), and spins needed for any 30x, 35x, or 40x bonus or deposit+bonus wagering rule.",
   path: "/tools/wagering-calculator",

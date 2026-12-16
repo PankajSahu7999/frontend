@@ -564,7 +564,7 @@ export default function AboutPage() {
 
               <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
                 <a
-                  href="https://www.begambleaware.org"
+                  href="https://www.gambleaware.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="h-11 px-6 rounded-xl bg-white border border-gray-300 hover:bg-gray-50 text-[#0F172A] text-xs font-bold flex items-center justify-center gap-2 transition shadow-sm"
@@ -574,7 +574,7 @@ export default function AboutPage() {
                 </a>
 
                 <a
-                  href="https://www.gamblingtherapy.org"
+                  href="https://gamblingtherapy.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="h-11 px-6 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition shadow-sm"

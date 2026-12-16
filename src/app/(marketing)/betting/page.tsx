@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const currentYear = new Date().getFullYear();
   return generateSEO({
-    title: `Best Sports Betting Sites ${currentYear} - Top Sportsbooks & Live Odds`,
+    title: `Best Sports Betting Sites ${currentYear} | Odds & Bonuses`,
     description:
       "Find the best online sports betting sites with competitive odds, live in-play wagering, esports coverage, and exclusive sports free bet bonuses.",
     path: "betting",

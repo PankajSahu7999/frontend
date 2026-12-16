@@ -38,14 +38,29 @@ export function generateSEO({
     ? ogImage
     : `${siteUrl}${ogImage.startsWith("/") ? ogImage : `/${ogImage}`}`;
 
-  const safeDescription =
-    description && description.length > 155
-      ? description.slice(0, 152).replace(/\s+\S*$/, "") + "..."
+  const safeTitle = (() => {
+    if (!title) return title;
+    if (title.length <= 60) return title;
+    const stripped = title
+      .replace(/\s*[|\-–—]\s*(Casino Reviews Book|Casino Guides|Casino News).*$/i, "")
+      .trim();
+    if (stripped.length > 0 && stripped.length <= 60) return stripped;
+    return title.slice(0, 60).replace(/\s+\S*$/, "").replace(/[,|\-–—:;]+$/, "").trim();
+  })();
+
+  const expandedDescription =
+    description && description.length > 0 && description.length < 110
+      ? `${description.replace(/[.!?]+$/, "")}. Read full verified analysis at Casino Reviews Book.`
       : description;
+
+  const safeDescription =
+    expandedDescription && expandedDescription.length > 155
+      ? expandedDescription.slice(0, 152).replace(/\s+\S*$/, "") + "..."
+      : expandedDescription;
 
   return {
     metadataBase: new URL(SITE.url),
-    title,
+    title: safeTitle,
     description: safeDescription,
     alternates: {
       canonical: url,
@@ -77,7 +92,7 @@ export function generateSEO({
     },
 
     openGraph: {
-      title,
+      title: safeTitle,
       description: safeDescription,
       url,
       siteName: SITE.name,
@@ -88,7 +103,7 @@ export function generateSEO({
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: title,
+          alt: safeTitle,
         },
       ],
       ...(publishedTime && {
@@ -103,7 +118,7 @@ export function generateSEO({
     twitter: {
       card: "summary_large_image",
       site: SITE.name,
-      title,
+      title: safeTitle,
       description: safeDescription,
       creator: SITE.author || SITE.name,
       images: [ogImage],

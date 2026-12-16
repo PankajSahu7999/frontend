@@ -163,7 +163,7 @@ export function Footer() {
 
               <li>
                 <a
-                  href="https://www.begambleaware.org"
+                  href="https://www.gambleaware.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-[#2E68FB]"
@@ -185,7 +185,7 @@ export function Footer() {
 
               <li>
                 <a
-                  href="https://www.gamblingtherapy.org"
+                  href="https://gamblingtherapy.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-[#2E68FB]"
@@ -196,7 +196,7 @@ export function Footer() {
 
               <li>
                 <a
-                  href="https://www.gamban.com"
+                  href="https://gamban.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-[#2E68FB]"
@@ -300,7 +300,7 @@ export function Footer() {
                   />
                 </a>
 
-                <a href="https://twitter.com/casinoreviewsbook" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
+                <a href="https://x.com/casinoreviewsbook" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Twitter">
                   <Image
                     src="/icons/twitter.png"
                     alt="Casino Reviews Book Twitter Account"
@@ -334,7 +334,7 @@ export function Footer() {
             <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 pt-2 lg:pt-0">
               {/* GambleAware */}
               <a
-                href="https://www.begambleaware.org"
+                href="https://www.gambleaware.org/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-0.5 px-2 py-1 rounded-md bg-white/80 border border-slate-200/90 hover:border-amber-400 hover:shadow-2xs transition-all"

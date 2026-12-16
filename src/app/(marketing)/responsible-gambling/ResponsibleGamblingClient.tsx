@@ -115,7 +115,7 @@ export default function ResponsibleGamblingPage() {
 
           <div className="flex flex-wrap gap-3 shrink-0 w-full md:w-auto">
             <a
-              href="https://www.begambleaware.org"
+              href="https://www.gambleaware.org/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto h-11 px-5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition shadow-md shadow-red-500/20"
@@ -123,7 +123,7 @@ export default function ResponsibleGamblingPage() {
               BeGambleAware <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <a
-              href="https://www.gamblingtherapy.org"
+              href="https://gamblingtherapy.org/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto h-11 px-5 rounded-xl bg-gray-100 hover:bg-gray-200 text-[#0F172A] font-bold text-xs flex items-center justify-center gap-2 transition"
@@ -486,7 +486,7 @@ export default function ResponsibleGamblingPage() {
             </p>
             <div className="pt-2 text-xs space-y-1 font-mono">
               <a
-                href="https://www.gamban.com"
+                href="https://gamban.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#2E68FB] underline block"

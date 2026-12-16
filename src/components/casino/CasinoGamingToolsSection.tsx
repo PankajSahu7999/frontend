@@ -177,7 +177,7 @@ export default function CasinoGamingToolsSection({
             <ExternalLink className="w-3 h-3" />
           </a>
           <a
-            href="https://www.gamblingtherapy.org"
+            href="https://gamblingtherapy.org/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-indigo-700 bg-white border border-indigo-200 hover:bg-indigo-50 transition shadow-2xs"

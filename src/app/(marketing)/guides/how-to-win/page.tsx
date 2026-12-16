@@ -34,7 +34,7 @@ const CATEGORY_ORDER = [
 
 export const metadata = generateSEO({
   title:
-    "How to Win at Online Casinos: Odds, Smart Player, RTP & Bankroll Strategies",
+    "How to Win at Online Casinos: Odds, RTP & Strategy",
   description:
     "Learn the best strategies to win at online casinos with our comprehensive guide. Improve your chances of success with expert tips and insights.",
   path: "/guides/how-to-win",

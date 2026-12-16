@@ -56,9 +56,38 @@ export async function getAllNews() {
   }
 }
 
+
+function slimCasinoForList(casino: any) {
+  if (!casino || typeof casino !== 'object') return casino;
+  const {
+    available_countries: _avail,
+    overview: _overview,
+    editor_view: _editorView,
+    meta_title: _mt,
+    meta_description: _md,
+    meta_keywords: _mk,
+    ...rest
+  } = casino;
+  return {
+    ...rest,
+    tags: Array.isArray(casino.tags)
+      ? casino.tags.map((t: any) => ({
+          tag_id: t.tag_id,
+          tag: t.tag ? { id: t.tag.id, name: t.tag.name, slug: t.tag.slug } : undefined,
+        }))
+      : [],
+    categories: Array.isArray(casino.categories)
+      ? casino.categories.map((cat: any) => ({
+          category_id: cat.category_id,
+          category: cat.category ? { id: cat.category.id, name: cat.category.name, slug: cat.category.slug } : undefined,
+        }))
+      : [],
+  };
+}
+
 export async function getAllCasinos() {
   try {
-    const res = await fetch(`${API_CONFIG.baseURL}/casinos`, {
+    const res = await fetch(`${API_CONFIG.baseURL}/casinos?slim=true`, {
       next: {
         revalidate: 300,
       },
@@ -68,7 +97,7 @@ export async function getAllCasinos() {
       return null;
     } else {
       const casinos = await res.json();
-      return casinos;
+      return Array.isArray(casinos) ? casinos.map(slimCasinoForList) : casinos;
     }
   } catch (error) {
     console.error("Casinos fetch error", error);
@@ -88,7 +117,11 @@ export async function getBettingCategoryBySlug(slug: string) {
 
     if (!res.ok) return null;
 
-    return await res.json();
+    const data = await res.json();
+    if (data && Array.isArray(data.casinos)) {
+      data.casinos = data.casinos.map(slimCasinoForList);
+    }
+    return data;
   } catch (error) {
     console.error("Failed to fetch betting category:", error);
     return null;
@@ -106,7 +139,11 @@ export async function getCasinoCategoryBySlug(slug: string) {
 
     if (!res.ok) return null;
 
-    return await res.json();
+    const data = await res.json();
+    if (data && Array.isArray(data.casinos)) {
+      data.casinos = data.casinos.map(slimCasinoForList);
+    }
+    return data;
   } catch (error) {
     console.error("Failed to fetch casino category:", error);
     return null;
@@ -167,7 +204,7 @@ export async function getAllGames() {
 
 export async function getAllCasinosUncached() {
   try {
-    const res = await fetch(`${API_CONFIG.baseURL}/casinos`, {
+    const res = await fetch(`${API_CONFIG.baseURL}/casinos?slim=true`, {
       cache: 'no-store',
     });
     if (!res.ok) return [];

@@ -167,9 +167,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const category = data.category;
+  const isEmptyCategory =
+    (data.casinos?.length ?? 0) === 0 &&
+    (data.category?.content_sections?.length ?? 0) === 0;
 
   return generateSEO({
-    title: `Best ${category.name} Betting Sites & Bonuses - Casino Reviews Book (${new Date().getFullYear()})`,
+    title: `Best ${category.name} Betting Sites (${new Date().getFullYear()})`,
+    noIndex: isEmptyCategory,
     description: `Compare top-rated online ${category.name} gambling options. Real player reviews, sign-up bonuses, and secure platforms.`,
     path: `/betting/${category.slug || slug}`,
     keywords: [
