@@ -53,6 +53,8 @@ export const SITE = {
     "https://t.me/casinoreviewsbook",
     "https://x.com/casinoreviewsbook",
     "https://github.com/casinoreviewsbook",
+    "https://casinoreviewsbook.substack.com/",
+    "https://medium.com/@casinoreviewsbook",
   ],
 
   keywords: [
