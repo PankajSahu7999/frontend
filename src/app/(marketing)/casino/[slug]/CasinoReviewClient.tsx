@@ -365,7 +365,7 @@ export default function CasinoReviewClient({ casino }: Props) {
         <h2 className="font-poppins text-[24px] font-bold leading-[24px] tracking-normal text-[#16171D] mb-3">
           About {casino.name}
         </h2>
-        <p className="font-poppins text-[14px] font-normal leading-[23px] tracking-normal text-[#475467]">
+        <p className="font-poppins text-[14px] font-normal leading-[23px] tracking-normal text-[#475467] whitespace-pre-line">
           {casino.overview || casino.short_description}
         </p>
 
@@ -681,7 +681,7 @@ export default function CasinoReviewClient({ casino }: Props) {
           </div>
           <div className="my-6 h-px bg-[#2E68FB]" />
           <div className="space-y-2">
-            <p className="text-[16px] leading-9 font-medium text-[#16171D]">
+            <p className="text-[16px] leading-9 font-medium text-[#16171D] whitespace-pre-line">
               {sanitizeEditorialText(casino.editor_view) ||
                 `After hands-on auditing of ${casino.name}, our analysts verified its ${casino.license_authority?.trim() || "gaming"} credentials, ${casino.withdrawal_time?.trim() || "24-48 hour"} payout processing, and ${mainBonusTitle} welcome package. Recommended for players seeking verified terms and dependable banking.`}
             </p>
