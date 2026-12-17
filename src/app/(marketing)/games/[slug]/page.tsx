@@ -23,7 +23,7 @@ type Props = {
 async function getGameBySlug(slug: string) {
   try {
     const res = await fetch(buildApiUrl(`/games/slug/${encodeURIComponent(slug)}`), {
-      cache: "no-store",
+      next: { revalidate: 60 },
     });
     if (res.ok) {
       return await res.json();
@@ -37,7 +37,7 @@ async function getGameBySlug(slug: string) {
 async function getSponsoredSlots() {
   try {
     const res = await fetch(buildApiUrl(`/games?is_sponsored=true`), {
-      cache: "no-store",
+      next: { revalidate: 60 },
     });
     if (res.ok) {
       return await res.json();
