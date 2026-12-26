@@ -16,6 +16,7 @@ import NewCasinoSection from "@/components/sections/NewCasino";
 import ExploreCasinoSection from "@/components/sections/ExploreCasino";
 import CategorySection from "@/components/sections/CategorySection";
 import CasinoFilter from "@/components/sections/CasinoFilter";
+import CategoryContentGuide from "@/components/sections/CategoryContentGuide";
 import React from 'react';
 
 export default function SlotsCategoryClient({
@@ -77,6 +78,13 @@ export default function SlotsCategoryClient({
             <CasinoShowsSection casinos={filteredCasinos} />
 
             <AllCasinoSection casinos={filteredCasinos} />
+
+            {category?.content_sections && category.content_sections.length > 0 && (
+                <CategoryContentGuide
+                    contentSections={category.content_sections}
+                    categoryName={category?.name || 'Slots'}
+                />
+            )}
 
             <NewsCarousel />
 
