@@ -13,33 +13,33 @@ export function HomeSEOSection() {
   const guideCards = [
     {
       icon: BookOpen,
-      title: "Game Strategy Guides",
-      badge: "Blackjack & Roulette",
+      title: "2027 Game Strategy Guides",
+      badge: "Blackjack & Poker",
       badgeColor: "bg-blue-100 text-[#2E68FB] border-blue-200",
       description:
-        "Learn basic strategy charts, house edge odds, and bankroll management to play smarter at the tables.",
-      cta: "Explore Game Strategies",
-      href: "/guides",
+        "Master basic blackjack charts, poker pot odds, and bankroll sizing to reduce casino house edge to ~0.5%.",
+      cta: "Read Blackjack Strategy",
+      href: "/guides/basic-blackjack-strategy",
     },
     {
       icon: Dices,
-      title: "Slot Mechanics & RTP",
+      title: "Best RTP Slots (2027)",
       badge: "Payout Audits",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       description:
-        "Understand return-to-player percentages, volatility ratings, and RNG mechanics before spinning real money slots.",
-      cta: "Read Slot Guides",
-      href: "/guides",
+        "Compare 97%–99% RTP slots, spot multi-RTP operator traps, and match slot volatility to your session budget.",
+      cta: "View Best RTP Slots",
+      href: "/guides/best-rtp-slots",
     },
     {
       icon: FileText,
-      title: "Bonus Wagering Rules",
-      badge: "Terms Decoded",
+      title: "New Year Bonus Wagering",
+      badge: "EV Calculator",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       description:
-        "Demystify wagering multiples, game weightings, and fine-print conditions to avoid predatory rollover caps.",
-      cta: "Master Bonus Rules",
-      href: "/guides",
+        "Calculate real 35x–40x playthrough requirements, max-bet rules, and expected value on 2027 welcome offers.",
+      cta: "Open Wagering Calculator",
+      href: "/tools/wagering-calculator",
     },
     {
       icon: Sparkles,
@@ -47,7 +47,7 @@ export function HomeSEOSection() {
       badge: "Web3 Gaming",
       badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
       description:
-        "Step-by-step guidance on crypto casino deposits, verifying cryptographic seed hashes, and fast withdrawals.",
+        "Step-by-step guidance on Bitcoin & USDT deposits, verifying SHA-256 seed hashes, and fast withdrawals.",
       cta: "View Crypto Guide",
       href: "/guides/crypto-gambling-101",
     },
@@ -67,10 +67,10 @@ export function HomeSEOSection() {
             </div>
           </div>
           <h2 className="font-poppins text-[26px] sm:text-[34px] font-bold leading-tight text-[#16171D] mt-3 mb-2">
-            Master Online Casinos With Expert Guides
+            2027 Casino Bonuses, Guides &amp; Fair-Play Research
           </h2>
           <p className="text-xs sm:text-sm text-[#475467] max-w-2xl leading-relaxed">
-            Level up your gameplay with verified strategy tutorials, payout audits, and transparent rules. Everything you need to play smarter and safer in one place.
+            Start New Year 2027 informed: explore verified bonus terms, slot RTP audits, table strategy charts, and fast payout benchmarks in one place.
           </p>
         </div>
 
@@ -139,7 +139,58 @@ export function HomeSEOSection() {
         })}
       </div>
 
-    
+      {/* 2027 New Year Casino Bonuses & Audit Overview (SEO Editorial Context) */}
+      <div className="mt-8 rounded-2xl border border-slate-200/80 bg-white/80 p-6 sm:p-8 shadow-xs">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10">
+          <div className="space-y-3">
+            <h2 className="font-poppins text-xl sm:text-2xl font-bold text-[#16171D]">
+              What Makes a 2027 New Year Casino Bonus Worth Claiming?
+            </h2>
+            <p className="text-xs sm:text-sm text-[#475467] leading-relaxed">
+              New Year casino promotions often advertise headline 100% to 200% match packages and hundreds of free spins, yet true player value always depends on wagering mechanics. Two 2027 welcome offers can carry wildly different real-money costs depending on whether 35x rollover applies solely to bonus funds or to deposit plus bonus combined, whether max-bet caps sit at $5 per spin, and whether high-RTP video slots contribute 100% toward playthrough.
+            </p>
+            <p className="text-xs sm:text-sm text-[#475467] leading-relaxed">
+              Before claiming any seasonal promotion in our{" "}
+              <Link href="/bonuses/welcome-bonuses" className="font-semibold text-[#2E68FB] hover:underline">
+                verified welcome bonuses directory
+              </Link>{" "}
+              or{" "}
+              <Link href="/bonuses/free-spins-bonuses" className="font-semibold text-[#2E68FB] hover:underline">
+                free spins offers hub
+              </Link>
+              , test exact expected value and spin volume inside our free{" "}
+              <Link href="/tools/wagering-calculator" className="font-semibold text-[#2E68FB] hover:underline">
+                Casino Bonus Wagering Calculator
+              </Link>
+              .
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="font-poppins text-xl sm:text-2xl font-bold text-[#16171D]">
+              How We Verify 2027 Licensing, Crypto Banking &amp; Payout Speeds
+            </h3>
+            <p className="text-xs sm:text-sm text-[#475467] leading-relaxed">
+              Every operator listed on Casino Reviews Book undergoes structured verification across regulatory licensing (UKGC, MGA, Curacao, Anjouan), KYC documentation clarity, and actual withdrawal speed ranges. Whether you prefer traditional cards and instant e-wallets or{" "}
+              <Link href="/casinos/crypto-casinos" className="font-semibold text-[#2E68FB] hover:underline">
+                verified Bitcoin &amp; USDT casinos
+              </Link>
+              , completing identity verification early helps unlock smooth settlements.
+            </p>
+            <p className="text-xs sm:text-sm text-[#475467] leading-relaxed">
+              Compare high-limit VIP options in our{" "}
+              <Link href="/casinos/high-roller-casinos" className="font-semibold text-[#2E68FB] hover:underline">
+                high roller casinos index
+              </Link>{" "}
+              or filter operators offering same-day payouts inside{" "}
+              <Link href="/casinos/fast-withdrawal-casinos" className="font-semibold text-[#2E68FB] hover:underline">
+                fast withdrawal casinos
+              </Link>{" "}
+              before opening a real-money account.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

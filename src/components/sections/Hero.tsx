@@ -30,52 +30,52 @@ export interface HeroSlideContent {
 
 // Three Hero Concepts from Documentation (Page 5-6)
 export const HOMEPAGE_HERO_SLIDES: HeroSlideContent[] = [
-  // Option 1 — Verification-first
+  // Option 1 — New Year 2027 & Verified Bonuses
   {
-    id: "verification-first",
-    eyebrow: "INDEPENDENT CASINO RESEARCH & REVIEWS",
-    h1: "Independent Online Casino Reviews",
-    h1Highlight: "For Players Who Want the Facts Before They Deposit",
+    id: "new-year-2027-bonuses",
+    eyebrow: "2027 NEW YEAR CASINO BONUSES & VERIFIED REVIEWS",
+    h1: "Best Online Casinos & New Year Bonuses 2027",
+    h1Highlight: "Up to 200% Welcome Matches, Free Spins & Fast Crypto Payouts",
     supportingCopy:
-      "We check licensing, KYC, bonus terms, payment methods, mobile experience and withdrawals, then turn the findings into clear casino reviews and comparisons. Availability always depends on your country and local rules.",
-    primaryCtaText: "Compare Casino Reviews",
-    primaryCtaHref: "/compare-casinos",
-    secondaryCtaText: "How We Review",
-    secondaryCtaHref: "#methodology",
+      "Start 2027 with independently audited online casinos. Compare verified New Year welcome bonuses, transparent wagering terms, instant crypto withdrawals, and licensing before you deposit.",
+    primaryCtaText: "Claim 2027 Welcome Bonuses",
+    primaryCtaHref: "/bonuses/welcome-bonuses",
+    secondaryCtaText: "Compare Casino Reviews",
+    secondaryCtaHref: "/compare-casinos",
     trustLine:
-      "Real-money testing • Licence checks • Bonus-term audits • Payout research • Affiliate disclosure",
+      "Updated for New Year 2027 • Licence & KYC checks • Bonus EV audited • 21+ Play Responsibly",
     bannerImage: "/images/hero/casinos-hero.webp",
   },
-  // Option 2 — Problem-first
+  // Option 2 — Bonus Wagering & EV Transparency
   {
-    id: "problem-first",
-    eyebrow: "COUNTRY-SPECIFIC CASINO INFORMATION",
-    h1: "Explore Online Casino",
-    h1Highlight: "Information by Country, Game Type and Bonus",
+    id: "bonuses-ev-2027",
+    eyebrow: "2027 BONUS AUDIT & WAGERING CALCULATOR",
+    h1: "Compare 2027 Casino Welcome Packages",
+    h1Highlight: "Low-Rollover Match Offers, Free Spins & Weekly Cashback",
     supportingCopy:
-      "Learn how licensing rules, legal restrictions, payment availability and casino access vary by jurisdiction. Explore country-specific guides to understand the local context before visiting an operator.",
-    primaryCtaText: "Explore Casino Reviews",
-    primaryCtaHref: "/casinos",
-    secondaryCtaText: "Read Casino Guides",
-    secondaryCtaHref: "/guides",
+      "Calculate real bonus expected value before claiming. Filter fast-withdrawal casinos, inspect 35x–40x wagering rules, and verify eligible slot contributions across 96+ reviewed platforms.",
+    primaryCtaText: "Explore All 2027 Bonuses",
+    primaryCtaHref: "/bonuses",
+    secondaryCtaText: "Open Wagering Calculator",
+    secondaryCtaHref: "/tools/wagering-calculator",
     trustLine:
-      "Clear criteria • Visible review dates • Transparent commercial disclosure",
+      "Clear rollover math • Visible review dates • Transparent affiliate disclosure",
     bannerImage: "/images/hero/bonuses-hero.webp",
   },
-  // Option 3 — Comparison-first
+  // Option 3 — Fast Payouts & Country Eligibility
   {
-    id: "comparison-first",
-    eyebrow: "COMPARE FEATURES BEFORE YOU CHOOSE",
-    h1: "Compare Casino Bonuses",
-    h1Highlight: "By Safety, Terms, Payments and Withdrawals",
+    id: "fast-payouts-2027",
+    eyebrow: "FAST PAYOUTS & CRYPTO CASINOS 2027",
+    h1: "Trusted Crypto & Fast-Payout Casinos",
+    h1Highlight: "Verified Licenses, Instant USDT & BTC Withdrawals by Country",
     supportingCopy:
-      "Compare available casino information in one place, from bonus wagering requirements and payment methods to withdrawal limits and processing policies. Review the terms and restrictions that may affect your choices.",
-    primaryCtaText: "Compare Casinos",
-    primaryCtaHref: "/compare-casinos",
+      "Check which real-money platforms accept players in your region, support rapid Bitcoin, USDT, or e-wallet cashouts, and pass independent safety and fair-play reviews.",
+    primaryCtaText: "Browse Fast Payout Sites",
+    primaryCtaHref: "/casinos/fast-withdrawal-casinos",
     secondaryCtaText: "Browse by Country",
     secondaryCtaHref: "/casinos-by-country",
     trustLine:
-      "Research-led reviews • Country-aware information • Research-Based Information",
+      "Research-led reviews • Country-aware availability • Independent payout testing",
     bannerImage: "/images/hero/betting-hero.webp",
   },
 ];

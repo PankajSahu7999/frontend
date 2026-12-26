@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 
 export function BonuesSection2() {
   return (
@@ -31,30 +32,47 @@ export function BonuesSection2() {
             
             {/* Bottom Content on Mobile / Left Content on Desktop */}
             <div className="flex flex-col items-center sm:items-start justify-center text-center sm:text-left gap-[20px] w-full sm:w-[375px] z-20 max-w-[375px] mx-auto sm:mx-0">
-              <h3 className="text-[22px] sm:text-[28px] font-extrabold text-[#111827] leading-tight tracking-tight">
-                Take on Challenges
-                <br />
-                and earn <span className="text-[#B45B1B] sm:text-inherit">15,000 Coins!</span>
-              </h3>
+              <div className="space-y-1.5">
+                <span className="inline-block rounded-full bg-amber-100 border border-amber-300 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-900">
+                  New Year 2027 Bonus Deals
+                </span>
+                <h3 className="text-[22px] sm:text-[28px] font-extrabold text-[#111827] leading-tight tracking-tight">
+                  Verified 2027 Welcome Bonuses
+                  <br />
+                  <span className="text-[#B45B1B] sm:text-inherit">&amp; Up to 225 Free Spins</span>
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 font-medium">
+                  Compare low-wagering deposit matches, cashback deals &amp; crypto promos.
+                </p>
+              </div>
 
-              <button
-                className="
-                  btn-amber-glow
-                  inline-flex items-center justify-center
-                  w-full sm:w-[227px]
-                  h-[49px]
-                  rounded-[80px]
-                  text-[#111827]
-                  font-bold
-                  text-[16px]
-                  uppercase
-                  tracking-wide
-                  bg-[linear-gradient(180deg,#FFE11F_0%,#FF8533_100%)]
-                  shadow-[0px_3px_0px_0px_#E36D1F]
-                "
-              >
-                Play Now
-              </button>
+              <div className="flex flex-col sm:flex-row items-center gap-3 w-full">
+                <Link
+                  href="/bonuses/welcome-bonuses"
+                  className="
+                    btn-amber-glow
+                    inline-flex items-center justify-center
+                    w-full sm:w-[227px]
+                    h-[49px]
+                    rounded-[80px]
+                    text-[#111827]
+                    font-bold
+                    text-[15px]
+                    uppercase
+                    tracking-wide
+                    bg-[linear-gradient(180deg,#FFE11F_0%,#FF8533_100%)]
+                    shadow-[0px_3px_0px_0px_#E36D1F]
+                  "
+                >
+                  Explore 2027 Bonuses
+                </Link>
+                <Link
+                  href="/tools/wagering-calculator"
+                  className="text-xs font-bold text-[#2E68FB] hover:underline whitespace-nowrap"
+                >
+                  Check Wagering EV →
+                </Link>
+              </div>
             </div>
 
             {/* Top Image on Mobile / Right Decorative Image on Desktop */}

@@ -6,12 +6,12 @@ export const SITE = {
   name: "Casino Reviews Book",
   shortName: "CRB",
   url: SITE_URL,
-  tagline: "Online Casino Reviews, Bonuses & Gambling Guides",
+  tagline: "2027 Online Casino Reviews, New Year Bonuses & Guides",
 
-  title: "Online Casino Reviews & Ratings | Casino Reviews Book",
+  title: "Best Online Casinos & 2027 Bonuses | Casino Reviews Book",
 
   description:
-    "Compare online casino reviews, licensing, bonus terms, payments and payout policies. Explore independent ratings and gambling guides before choosing a casino.",
+    "Compare top 2027 online casinos, verified New Year welcome bonuses, free spins, wagering terms & fast crypto payouts tested by independent analysts.",
 
   locale: "en_US",
   language: "en-US",

@@ -22,6 +22,10 @@ export const metadata = generateSEO({
     "independent casino reviews",
     "casino ratings",
     "licensed casino reviews",
+    "2027 casino bonuses",
+    "new year casino bonuses 2027",
+    "best online casinos 2027",
+    "verified welcome bonuses",
     "casino withdrawal reviews",
     "safe online gambling",
   ],
@@ -63,6 +67,11 @@ export default async function Home() {
           question: "Do you guarantee payouts?",
           answer:
             "No. We do not operate casinos, hold player funds or guarantee operator payouts. We audit and report operator withdrawal rules, payment methods, and processing records.",
+        },
+        {
+          question: "How do I check if a 2027 New Year casino bonus is fair?",
+          answer:
+            "Check whether the wagering requirement applies to the bonus amount only or Deposit + Bonus, confirm the maximum bet cap during rollover, verify excluded high-RTP slots, and calculate real expected value before claiming.",
         },
         {
           question: "Are online casinos legal everywhere?",
